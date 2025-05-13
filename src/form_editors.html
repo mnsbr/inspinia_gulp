@@ -1,0 +1,88 @@
+@@include('./partials/html.html')
+
+<head>
+    @@include("./partials/title-meta.html", {"title": "Text Editor"})
+
+    <link href="plugins/summernote/css/summernote-bs5.min.css" rel="stylesheet">
+
+    @@include('./partials/head-css.html')
+</head>
+
+<body>
+
+    <div id="wrapper">
+
+        @@include('./partials/sidenav.html')
+
+        <div id="page-wrapper" class="gray-bg">
+
+            @@include('./partials/topbar.html')
+
+            @@include("./partials/page-title.html", {"title":"Text Editor","subtitle":"Forms"})
+
+            <div class="wrapper wrapper-content">
+
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Wyswig Summernote Editor</h5>
+                                <div class="ibox-tools">
+                                    <a class="collapse-link">
+                                        <i class="fa fa-chevron-up"></i>
+                                    </a>
+                                    <a class="dropdown-toggle" data-bs-toggle="dropdown" href="#">
+                                        <i class="fa fa-wrench"></i>
+                                    </a>
+                                    <ul class="dropdown-menu dropdown-user">
+                                        <li><a href="#" class="dropdown-item">Config option 1</a>
+                                        </li>
+                                        <li><a href="#" class="dropdown-item">Config option 2</a>
+                                        </li>
+                                    </ul>
+                                    <a class="close-link">
+                                        <i class="fa fa-times"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="ibox-content p-0">
+
+                                <div class="summernote">
+                                    <h3>Lorem Ipsum is simply</h3>
+                                    dummy text of the printing and typesetting industry. <strong>Lorem Ipsum has been the industry's</strong> standard dummy text ever since the 1500s,
+                                    when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic
+                                    typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with
+                                    <br />
+                                    <br />
+                                    <ul>
+                                        <li>Remaining essentially unchanged</li>
+                                        <li>Make a type specimen book</li>
+                                        <li>Unknown printer</li>
+                                    </ul>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+
+            @@include('./partials/footer.html')
+
+        </div>
+
+    </div>
+
+    @@include('./partials/right-sidebar.html')
+
+    @@include('./partials/footer-scripts.html')
+
+    <!-- SUMMERNOTE -->
+    <script src="plugins/summernote/js/summernote-bs5.min.js"></script>
+
+    <script src="js/demo/form_editor.js"></script>
+
+</body>
+
+</html>

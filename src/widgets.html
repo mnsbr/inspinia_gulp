@@ -1,0 +1,488 @@
+@@include('./partials/html.html')
+
+<head>
+    @@include("./partials/title-meta.html", {"title": "Widgets"})
+
+    @@include('./partials/head-css.html')
+</head>
+
+<body>
+
+    <div id="wrapper">
+
+        @@include('./partials/sidenav.html')
+
+        <div id="page-wrapper" class="gray-bg">
+
+            @@include('./partials/topbar.html')
+
+            @@include("./partials/page-title.html", {"title":"Widgets","subtitle":"App Views"})
+
+            <div class="wrapper wrapper-content animated fadeInRight">
+                <div class="row">
+                    <div class="col-lg-3">
+                        <div class="widget bg-light">
+                            <div class="row">
+                                <div class="col-4 text-center">
+                                    <i class="fa fa-trophy fa-5x"></i>
+                                </div>
+                                <div class="col-8 text-end">
+                                    <span> Today income </span>
+                                    <h2 class="font-bold">$ 4,232</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="widget style1 text-bg-primary">
+                            <div class="row">
+                                <div class="col-4">
+                                    <i class="fa fa-cloud fa-5x"></i>
+                                </div>
+                                <div class="col-8 text-end">
+                                    <span> Today degrees </span>
+                                    <h2 class="text-white">26'C</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="widget style1 text-bg-info">
+                            <div class="row">
+                                <div class="col-4">
+                                    <i class="fa fa-envelope fa-5x"></i>
+                                </div>
+                                <div class="col-8 text-end">
+                                    <span> New messages </span>
+                                    <h2 class="text-white">260</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="widget style1 text-bg-warning">
+                            <div class="row">
+                                <div class="col-4">
+                                    <i class="fa fa-music fa-5x"></i>
+                                </div>
+                                <div class="col-8 text-end">
+                                    <span> New albums </span>
+                                    <h2 class="text-white">12</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="widget text-bg-primary p-0">
+                            <div class="p-4">
+                                <h1 class="text-white mt-0 fw-light">$1,540</h1>
+
+                                <h3 class="text-white m-0">
+                                    Annual Income
+                                </h3>
+                                <small>Income form project Alpha.</small>
+                            </div>
+                            <div class="flot-chart">
+                                <div class="flot-chart-content" id="flot-chart1"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="widget text-bg-info p-0">
+                            <div class="p-3">
+                                <h1 class="text-white">$ 210,660</h1>
+
+                                <h3 class="text-white m-0">
+                                    Monthly Income
+                                </h3>
+                                <small>Income form project Beta.</small>
+                            </div>
+                            <div class="flot-chart">
+                                <div class="flot-chart-content" id="flot-chart2"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="widget bg-light p-0">
+                            <div class="p-3">
+                                <h1 class="m-xs">$ 50,992</h1>
+
+                                <h3 class="m-0">
+                                    Half-year Revenue Margin
+                                </h3>
+                                <small>Sales marketing.</small>
+                            </div>
+                            <div class="flot-chart">
+                                <div class="flot-chart-content" id="flot-chart3"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-2">
+                        <div class="widget style1 text-bg-primary">
+                            <div class="row vertical-align">
+                                <div class="col-3">
+                                    <i class="fa fa-user fa-3x"></i>
+                                </div>
+                                <div class="col-9 text-end">
+                                    <h2 class="text-white">217</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2">
+                        <div class="widget style1 text-bg-primary">
+                            <div class="row vertical-align">
+                                <div class="col-3">
+                                    <i class="fa fa-thumbs-up fa-3x"></i>
+                                </div>
+                                <div class="col-9 text-end">
+                                    <h2 class="text-white">400</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2">
+                        <div class="widget style1 text-bg-primary">
+                            <div class="row vertical-align">
+                                <div class="col-3">
+                                    <i class="fa fa-rss fa-3x"></i>
+                                </div>
+                                <div class="col-9 text-end">
+                                    <h2 class="text-white">10</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2">
+                        <div class="widget style1 text-bg-info">
+                            <div class="row vertical-align">
+                                <div class="col-3">
+                                    <i class="fa fa-phone fa-3x"></i>
+                                </div>
+                                <div class="col-9 text-end">
+                                    <h2 class="text-white">120</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2">
+                        <div class="widget style1 text-bg-info">
+                            <div class="row vertical-align">
+                                <div class="col-3">
+                                    <i class="fa fa-euro fa-3x"></i>
+                                </div>
+                                <div class="col-9 text-end">
+                                    <h2 class="text-white">462</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2">
+                        <div class="widget style1 text-bg-warning">
+                            <div class="row vertical-align">
+                                <div class="col-3">
+                                    <i class="fa fa-shield fa-3x"></i>
+                                </div>
+                                <div class="col-9 text-end">
+                                    <h2 class="text-white">610</h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-4">
+                        <div class="widget-head-color-box text-bg-primary p-4 text-center">
+                            <div class="mb-3">
+                                <h2 class="text-white m-0">
+                                    Alex Smith
+                                </h2>
+                                <small>Founder of Groupeq</small>
+                            </div>
+                            <img src="img/users/avatar-2.jpg" class="rounded-circle circle-border mb-3" height="72" alt="profile">
+                            <div>
+                                <span>100 Tweets</span> |
+                                <span>350 Following</span> |
+                                <span>610 Followers</span>
+                            </div>
+                        </div>
+                        <div class="widget-text-box">
+                            <h4 class="media-heading">Alex Smith</h4>
+                            <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+                            <div class="text-end">
+                                <a href="" class="btn btn-xs btn-white"><i class="fa fa-thumbs-up"></i> Like </a>
+                                <a href="" class="btn btn-xs btn-primary"><i class="fa fa-heart"></i> Love</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2">
+                        <div class="widget text-bg-primary p-4 text-center">
+                            <div class="mb-3">
+                                <i class="fa fa-shield fa-4x"></i>
+                                <h1 class="text-white">456</h1>
+                                <h3 class="text-white m-0">
+                                    Shield
+                                </h3>
+                                <small>power</small>
+                            </div>
+                        </div>
+                        <div class="widget bg-light p-4 text-center">
+                            <div class="mb-3">
+                                <i class="fa-solid fa-bolt-lightning fa-4x"></i>
+                                <h1 class="m-xs">612</h1>
+                                <h3 class="m-0">
+                                    Thunder
+                                </h3>
+                                <small>amount</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="widget text-bg-info p-xl">
+
+                            <h2 class="text-white">
+                                Janet Smith
+                            </h2>
+                            <ul class="list-unstyled mt-3">
+                                <li>
+                                    <span class="fa fa-envelope me-1"></span>
+                                    <label>Email:</label>
+                                    mike@mail.com
+                                </li>
+                                <li>
+                                    <span class="fa fa-home me-1"></span>
+                                    <label>Address:</label>
+                                    Street 200, Avenue 10
+                                </li>
+                                <li>
+                                    <span class="fa fa-phone me-1"></span>
+                                    <label>Contact:</label>
+                                    (+121) 678 3462
+                                </li>
+                            </ul>
+
+                        </div>
+                        <div class="widget text-bg-danger p-4 text-center">
+                            <div class="mb-3">
+                                <i class="fa fa-bell fa-4x"></i>
+                                <h1 class="text-white">47</h1>
+                                <h3 class="text-white m-0">
+                                    Notification
+                                </h3>
+                                <small>We detect the error.</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-2">
+                        <div class="widget text-bg-warning p-4 text-center">
+                            <div class="mb-3">
+                                <i class="fa fa-thumbs-up fa-4x"></i>
+                                <h1 class="text-white">520</h1>
+                                <h3 class="text-white m-0">
+                                    Likes
+                                </h3>
+                                <small>amount</small>
+                            </div>
+                        </div>
+                        <div class="widget text-bg-warning p-4 text-center">
+                            <div class="mb-3">
+                                <i class="fa fa-warning fa-4x"></i>
+                                <h1 class="text-white">Alarm</h1>
+                                <h3 class="text-white m-0">
+                                    Do
+                                </h3>
+                                <small>something</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-3">
+                    <div class="col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-content">
+                                <div>
+                                    <div class="chat-activity-list">
+
+                                        <div class="chat-element">
+                                            <a href="#" class="float-start">
+                                                <img alt="image" class="rounded-circle" src="img/users/avatar-2.jpg">
+                                            </a>
+                                            <div class="media-body ">
+                                                <small class="float-end text-primary">1m ago</small>
+                                                <span class="ff-secondary fw-semibold">Mike Smith</span>
+                                                <p class="mb-1">
+                                                    Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been
+                                                </p>
+                                                <small class="text-muted">Today 4:21 pm - 12.06.2025</small>
+                                            </div>
+                                        </div>
+
+                                        <div class="chat-element right">
+                                            <a href="#" class="float-end">
+                                                <img alt="image" class="rounded-circle" src="img/users/avatar-3.jpg">
+                                            </a>
+                                            <div class="media-body text-end ">
+                                                <small class="float-start">5m ago</small>
+                                                <span class="ff-secondary fw-semibold">John Smith</span>
+                                                <p class="mb-1">
+                                                    Lorem Ipsum is simply dummy text of the printing.
+                                                </p>
+                                                <small class="text-muted">Today 4:21 pm - 12.06.2025</small>
+                                            </div>
+                                        </div>
+
+                                        <div class="chat-element ">
+                                            <a href="#" class="float-start">
+                                                <img alt="image" class="rounded-circle" src="img/users/avatar-2.jpg">
+                                            </a>
+                                            <div class="media-body ">
+                                                <small class="float-end">2h ago</small>
+                                                <span class="ff-secondary fw-semibold">Mike Smith</span>
+                                                <p class="mb-1">
+                                                    Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been
+                                                </p>
+                                                <small class="text-muted">Today 4:21 pm - 12.06.2025</small>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="chat-form">
+                                    <form role="form">
+                                        <div class="form-group">
+                                            <textarea class="form-control" placeholder="Message"></textarea>
+                                        </div>
+                                        <div class="text-end">
+                                            <button type="submit" class="btn btn-sm btn-primary mt-n1"><strong>Send message</strong></button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div>
+                            <table class="table">
+                                <tbody>
+                                    <tr>
+                                        <td>
+                                            <button type="button" class="btn btn-danger me-2">12</button>
+                                            Total messages
+                                        </td>
+                                        <td>
+                                            <button type="button" class="btn btn-primary me-2">28</button>
+                                            Posts
+                                        </td>
+                                        <td>
+                                            <button type="button" class="btn btn-info me-2">15</button>
+                                            Comments
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <button type="button" class="btn btn-info me-2">20</button>
+                                            News
+                                        </td>
+                                        <td>
+                                            <button type="button" class="btn btn-success me-2">40</button>
+                                            Likes
+                                        </td>
+                                        <td>
+                                            <button type="button" class="btn btn-danger me-2">30</button>
+                                            Notifications
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <button type="button" class="btn btn-warning me-2">20</button>
+                                            Albums
+                                        </td>
+                                        <td>
+                                            <button type="button" class="btn btn-default me-2">40</button>
+                                            Groups
+                                        </td>
+                                        <td>
+                                            <button type="button" class="btn btn-warning me-2">30</button>
+                                            Permissions
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div>
+                            <div class="row">
+                                <div class="col-md-6">
+                                    <div class="ibox-content text-center">
+                                        <h3>Nicki Smith</h3>
+                                        <div class="mb-2">
+                                            <img alt="image" class="rounded-circle" src="img/users/avatar-10.jpg" height="48">
+                                        </div>
+                                        <p class="font-bold">Consectetur adipisicing</p>
+
+                                        <div class="text-center">
+                                            <a href="" class="btn btn-xs btn-white"><i class="fa fa-thumbs-up"></i> Like </a>
+                                            <a href="" class="btn btn-xs btn-primary"><i class="fa fa-heart"></i> Love</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="ibox-content">
+                                        <div>
+                                            <div>
+                                                <span>Memory</span>
+                                                <small class="float-end">10/200 GB</small>
+                                            </div>
+                                            <div class="progress progress-small mb-3">
+                                                <div style="width: 60%;" class="progress-bar"></div>
+                                            </div>
+
+                                            <div>
+                                                <span>Bandwidth</span>
+                                                <small class="float-end">20 GB</small>
+                                            </div>
+                                            <div class="progress progress-small mb-3">
+                                                <div style="width: 50%;" class="progress-bar"></div>
+                                            </div>
+
+                                            <div>
+                                                <span>FTP</span>
+                                                <small class="float-end">400 GB</small>
+                                            </div>
+                                            <div class="progress progress-small">
+                                                <div style="width: 20%;" class="progress-bar progress-bar-danger"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            @@include('./partials/footer.html')
+
+        </div>
+
+    </div>
+    
+    @@include('./partials/right-sidebar.html')
+
+    @@include('./partials/footer-scripts.html')
+
+    <!-- jquery UI -->
+    <script src="plugins/jquery-ui/js/jquery-ui.min.js"></script>
+
+    <!-- Flot -->
+    <script src="plugins/flot/js/jquery.flot.js"></script>
+
+    <script src="js/demo/widgets.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,167 @@
+@@include('./partials/html.html')
+
+<head>
+    @@include("./partials/title-meta.html", {"title": "Validation"})
+
+    @@include('./partials/head-css.html')
+</head>
+
+<body>
+
+    <div id="wrapper">
+
+        @@include('./partials/sidenav.html')
+
+        <div id="page-wrapper" class="gray-bg">
+
+            @@include('./partials/topbar.html')
+
+            @@include("./partials/page-title.html", {"title":"Validation","subtitle":"Tables"})
+
+            <div class="wrapper wrapper-content animated fadeInRight">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Validation</h5>
+                            </div>
+                            <div class="ibox-content">
+                                <h2 class="fs-14">
+                                    jQuery Validation Plugin - Form validation made easy
+                                </h2>
+                                <p>
+                                    The jQuery Validation Plugin provides drop-in validation for your existing forms, while making all kinds of customizations to fit your application really easy.
+                                </p>
+
+                                <p class="font-bold">Example form with custom validation on each form control</p>
+                                <form role="form" id="form">
+                                    <div class="form-group"><label>Email</label> <input type="email" placeholder="Enter email" class="form-control" required></div>
+                                    <div class="form-group"><label>Password</label> <input type="password" placeholder="Password" class="form-control" name="password"></div>
+                                    <div class="form-group"><label>Url</label> <input type="text" placeholder="Enter email" class="form-control" name="url"></div>
+                                    <div class="form-group"><label>Number</label> <input type="text" placeholder="Enter email" class="form-control" name="number"></div>
+                                    <div class="form-group"><label>MinLength</label> <input type="text" placeholder="Enter email" class="form-control" name="min"></div>
+                                    <div class="form-group"><label>MaxLength</label> <input type="text" placeholder="Enter email" class="form-control" name="max"></div>
+                                    <div>
+                                        <button class="btn btn-sm btn-primary mt-n1" type="submit"><strong>Submit</strong></button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+
+
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Methods</h5>
+                            </div>
+                            <div class="ibox-content">
+                                <h2 class="fs-14">
+                                    List of built-in Validation methods
+                                </h2>
+                                <p>
+                                    A set of standard validation methods is provided:
+                                </p>
+
+                                <table class="table table-bordered">
+                                    <thead>
+                                        <tr>
+                                            <th>Method</th>
+                                            <th>Description</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td><code>remote</code></td>
+                                            <td>Requests a resource to check the element for validity.</td>
+                                        </tr>
+                                        <tr>
+                                            <td><code>minlength</code></td>
+                                            <td>Makes the element require a given minimum length.</td>
+                                        </tr>
+                                        <tr>
+                                            <td> <code>maxlength</code></td>
+                                            <td>Makes the element require a given maxmimum length.</td>
+                                        </tr>
+                                        <tr>
+                                            <td> <code>rangelength</code></td>
+                                            <td> Makes the element require a given value range.</td>
+                                        </tr>
+                                        <tr>
+                                            <td> <code>min</code></td>
+                                            <td> Makes the element require a given minimum.</td>
+                                        </tr>
+                                        <tr>
+                                            <td> <code>max</code></td>
+                                            <td> Makes the element require a given maximum.</td>
+                                        </tr>
+                                        <tr>
+                                            <td> <code>range</code></td>
+                                            <td> Makes the element require a given value range.</td>
+                                        </tr>
+                                        <tr>
+                                            <td> <code>email</code>></td>
+                                            <td> Makes the element require a valid email</td>
+                                        </tr>
+                                        <tr>
+                                            <td> <code>url</code></td>
+                                            <td> Makes the element require a valid url</td>
+                                        </tr>
+                                        <tr>
+                                            <td> <code>date</code></td>
+                                            <td> Makes the element require a date.</td>
+                                        </tr>
+                                        <tr>
+                                            <td> <code>dateISO</code></td>
+                                            <td> Makes the element require an ISO date.</td>
+                                        </tr>
+                                        <tr>
+                                            <td> <code>number</code></td>
+                                            <td> Makes the element require a decimal number.</td>
+                                        </tr>
+                                        <tr>
+                                            <td> <code>digits</code></td>
+                                            <td> Makes the element require digits only.</td>
+                                        </tr>
+                                        <tr>
+                                            <td> <code>creditcard</code></td>
+                                            <td> Makes the element require a credit card number.</td>
+                                        </tr>
+                                        <tr>
+                                            <td> <code>equalTo</code></td>
+                                            <td> Requires the element to be the same as another one</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+
+            </div>
+
+            @@include('./partials/footer.html')
+
+        </div>
+
+    </div>
+
+    @@include('./partials/right-sidebar.html')
+
+
+
+    @@include('./partials/footer-scripts.html')
+
+    <script src="plugins/jquery-ui/js/jquery-ui.min.js"></script>
+
+    <!-- Jquery Validate Plugins js -->
+    <script src="plugins/jquery-validation/js/jquery.validate.min.js"></script>
+
+    <!-- Demo js -->
+    <script src="js/demo/form_validation.js"></script>
+
+</body>
+
+</html>

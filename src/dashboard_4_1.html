@@ -1,0 +1,462 @@
+@@include('./partials/html.html')
+
+<head>
+    @@include("./partials/title-meta.html", {"title": "Dashboard v.4"})
+
+    @@include('./partials/head-css.html')
+</head>
+
+<body>
+    <div id="wrapper">
+
+        @@include('./partials/sidenav.html')
+
+        <div id="page-wrapper" class="gray-bg">
+
+            @@include('./partials/topbar.html')
+
+            <div class="wrapper wrapper-content">
+                <div class="row">
+                    <div class="col-xl-2 col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <div class="ibox-tools">
+                                    <span class="label label-success float-end">Monthly</span>
+                                </div>
+                                <h5>Views</h5>
+                            </div>
+                            <div class="ibox-content">
+                                <h1 class="mt-0 fw-light mb-1">386,200</h1>
+                                <div class="stat-percent font-bold text-success">98% <i class="fa fa-bolt"></i></div>
+                                <small>Total Views</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <div class="ibox-tools">
+                                    <span class="label label-info float-end">Annual</span>
+                                </div>
+                                <h5>Orders</h5>
+                            </div>
+                            <div class="ibox-content">
+                                <h1 class="mt-0 fw-light mb-1">80,800</h1>
+                                <div class="stat-percent font-bold text-info">20% <i class="fa fa-level-up"></i></div>
+                                <small>New Orders</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-xl-4 col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <div class="ibox-tools">
+                                    <span class="label label-primary float-end">Today</span>
+                                </div>
+                                <h5>Visits</h5>
+                            </div>
+                            <div class="ibox-content">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <h1 class="mt-0 fw-light mb-1">406,42</h1>
+                                        <div class="font-bold text-primary">44% <i class="fa fa-level-up"></i> <small>Rapid Pace</small></div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h1 class="mt-0 fw-light mb-1">206,12</h1>
+                                        <div class="font-bold text-primary">22% <i class="fa fa-level-up"></i> <small>Slow Pace</small></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-4 col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Monthly Income</h5>
+                                <div class="ibox-tools">
+                                    <span class="label label-primary">Updated 12.2025</span>
+                                </div>
+                            </div>
+                            <div class="ibox-content p-0">
+                                <div class="flot-chart mt-3" style="height: 70px;">
+                                    <div class="flot-chart-content" id="flot-chart1"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-8">
+                        <div class="ibox">
+                            <div class="ibox-content">
+                                <div class="mb-3">
+                                    <span class="float-end text-end">
+                                        <small>Average value of sales in the past month in: <span class="ff-secondary fw-semibold">United States</span></small>
+                                        <br />
+                                        All sales: $162,862
+                                    </span>
+                                    <h3 class="font-bold mb-1">
+                                        Half-year Revenue Margin
+                                    </h3>
+                                    <small>Sales marketing.</small>
+                                </div>
+
+                                <div class="mt-2">
+
+                                    <div class="row">
+                                        <div class="col-md-8">
+                                            <div>
+                                                <canvas id="lineChart" height="120"></canvas>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <ul class="stat-list mt-3">
+                                                <li class="mb-4">
+                                                    <h2 class="m-0 fw-light">2,346</h2>
+                                                    <small>Total orders in period</small>
+                                                    <div class="stat-percent">48% <i class="fa fa-level-up text-primary"></i></div>
+                                                    <div class="progress progress-mini">
+                                                        <div style="width: 48%;" class="progress-bar"></div>
+                                                    </div>
+                                                </li>
+                                                <li class="mb-4">
+                                                    <h2 class="m-0 fw-light">4,422</h2>
+                                                    <small>Orders in last month</small>
+                                                    <div class="stat-percent">60% <i class="fa fa-level-down text-primary"></i></div>
+                                                    <div class="progress progress-mini">
+                                                        <div style="width: 60%;" class="progress-bar"></div>
+                                                    </div>
+                                                </li>
+                                                <li>
+                                                    <h2 class="m-0 fw-light">9,180</h2>
+                                                    <small>Monthly income from orders</small>
+                                                    <div class="stat-percent">22% <i class="fa fa-bolt text-primary"></i></div>
+                                                    <div class="progress progress-mini">
+                                                        <div style="width: 22%;" class="progress-bar"></div>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="mt-3">
+                                    <small class="float-end">
+                                        <i class="fa-regular fa-clock"> </i>
+                                        Update on 16.07.2025
+                                    </small>
+                                    <small>
+                                        <span class="ff-secondary fw-semibold">Analysis of sales:</span> The value has been changed over time, and last month reached a level over $50,000.
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <div class="ibox-tools">
+                                    <span class="label label-warning">Data has changed</span>
+                                </div>
+                                <h5>User activity</h5>
+                            </div>
+                            <div class="ibox-content border-bottom-0">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <small class="stats-label">Pages / Visit</small>
+                                        <h4 class="mb-0">312 456.90</h4>
+                                    </div>
+                        
+                                    <div class="col-4">
+                                        <small class="stats-label">% New Visits</small>
+                                        <h4 class="mb-0">58.75%</h4>
+                                    </div>
+                                    <div class="col-4">
+                                        <small class="stats-label">Last week</small>
+                                        <h4 class="mb-0">510.832</h4>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ibox-content border-bottom-0">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <small class="stats-label">Pages / Visit</small>
+                                        <h4 class="mb-0">725 210.40</h4>
+                                    </div>
+                        
+                                    <div class="col-4">
+                                        <small class="stats-label">% New Visits</small>
+                                        <h4 class="mb-0">81.64%</h4>
+                                    </div>
+                                    <div class="col-4">
+                                        <small class="stats-label">Last week</small>
+                                        <h4 class="mb-0">489.374</h4>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ibox-content border-bottom-0">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <small class="stats-label">Pages / Visit</small>
+                                        <h4 class="mb-0">528 674.30</h4>
+                                    </div>
+                        
+                                    <div class="col-4">
+                                        <small class="stats-label">% New Visits</small>
+                                        <h4 class="mb-0">72.98%</h4>
+                                    </div>
+                                    <div class="col-4">
+                                        <small class="stats-label">Last week</small>
+                                        <h4 class="mb-0">198.356</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        
+                            <div class="ibox-content border-bottom-0">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <small class="stats-label">Pages / Visit</small>
+                                        <h4 class="mb-0">482 920.10</h4>
+                                    </div>
+                        
+                                    <div class="col-4">
+                                        <small class="stats-label">% New Visits</small>
+                                        <h4 class="mb-0">69.45%</h4>
+                                    </div>
+                                    <div class="col-4">
+                                        <small class="stats-label">Last week</small>
+                                        <h4 class="mb-0">207.781</h4>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="ibox-content">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <small class="stats-label">Pages / Visit</small>
+                                        <h4 class="mb-0">482 920.10</h4>
+                                    </div>
+                        
+                                    <div class="col-4">
+                                        <small class="stats-label">% New Visits</small>
+                                        <h4 class="mb-0">69.45%</h4>
+                                    </div>
+                                    <div class="col-4">
+                                        <small class="stats-label">Last week</small>
+                                        <h4 class="mb-0">207.781</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Custom Responsive Table </h5>
+                                <div class="ibox-tools">
+                                    <a class="collapse-link">
+                                        <i class="fa fa-chevron-up"></i>
+                                    </a>
+                                    <a class="dropdown-toggle" data-bs-toggle="dropdown" href="#">
+                                        <i class="fa fa-wrench"></i>
+                                    </a>
+                                    <ul class="dropdown-menu dropdown-user">
+                                        <li><a href="#" class="dropdown-item">Config option 1</a>
+                                        </li>
+                                        <li><a href="#" class="dropdown-item">Config option 2</a>
+                                        </li>
+                                    </ul>
+                                    <a class="close-link">
+                                        <i class="fa fa-times"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="ibox-content">
+                                <div class="row">
+                                    <div class="col-sm-9 mb-1">
+                                        <div data-bs-toggle="buttons" class="btn-group">
+                                            <label class="btn btn-sm btn-white"> <input class="btn-check" type="radio" id="option1" name="options"> Day </label>
+                                            <label class="btn btn-sm btn-white active"> <input class="btn-check" type="radio" id="option2" name="options"> Week </label>
+                                            <label class="btn btn-sm btn-white"> <input class="btn-check" type="radio" id="option3" name="options"> Month </label>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-3">
+                                        <div class="input-group mb-3">
+                                            <input type="text" class="form-control form-control-sm" placeholder="Search">
+                                            <button class="btn btn-sm btn-primary" type="button">Go!</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="table-responsive">
+                                    <table class="table table-striped">
+                                        <thead class="ff-secondary">
+                                            <tr>
+                                                <th>#</th>
+                                                <th>Project</th>
+                                                <th>Name</th>
+                                                <th>Phone</th>
+                                                <th>Company</th>
+                                                <th>Completed</th>
+                                                <th>Task</th>
+                                                <th>Date</th>
+                                                <th>Action</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>1</td>
+                                                <td>Omega Project <small>High-priority project</small></td>
+                                                <td>Michael Brown</td>
+                                                <td>0800 123456</td>
+                                                <td>Innovate Tech Ltd</td>
+                                                <td><span class="pie">0.78/2.312</span></td>
+                                                <td>30%</td>
+                                                <td>Feb 12, 2024</td>
+                                                <td><a href="#"><i class="fa fa-check text-primary"></i></a></td>
+                                            </tr>
+                                            <tr>
+                                                <td>2</td>
+                                                <td>Delta Project</td>
+                                                <td>Sarah Johnson</td>
+                                                <td>0500 987654</td>
+                                                <td>NextGen Solutions</td>
+                                                <td><span class="pie">5,3</span></td>
+                                                <td>55%</td>
+                                                <td>Feb 15, 2024</td>
+                                                <td><a href="#"><i class="fa fa-check text-primary"></i></a></td>
+                                            </tr>
+                                            <tr>
+                                                <td>3</td>
+                                                <td>Zeta Project</td>
+                                                <td>David Williams</td>
+                                                <td>0800 567890</td>
+                                                <td>Future Corp</td>
+                                                <td><span class="pie">4,2</span></td>
+                                                <td>82%</td>
+                                                <td>Feb 18, 2024</td>
+                                                <td><a href="#"><i class="fa fa-check text-primary"></i></a></td>
+                                            </tr>
+                                            <tr>
+                                                <td>4</td>
+                                                <td>Beta Project</td>
+                                                <td>Emily Davis</td>
+                                                <td>(016977) 1234</td>
+                                                <td>Visionary Ltd</td>
+                                                <td><span class="pie">3,8</span></td>
+                                                <td>25%</td>
+                                                <td>Feb 22, 2024</td>
+                                                <td><a href="#"><i class="fa fa-check text-primary"></i></a></td>
+                                            </tr>
+                                            <tr>
+                                                <td>5</td>
+                                                <td>Phoenix Project</td>
+                                                <td>Robert Wilson</td>
+                                                <td>0700 654321</td>
+                                                <td>Ascend Enterprises</td>
+                                                <td><span class="pie">6,1</span></td>
+                                                <td>45%</td>
+                                                <td>Feb 26, 2024</td>
+                                                <td><a href="#"><i class="fa fa-check text-primary"></i></a></td>
+                                            </tr>
+                                            <tr>
+                                                <td>6</td>
+                                                <td>Vortex Project</td>
+                                                <td>Jessica Lee</td>
+                                                <td>0600 321789</td>
+                                                <td>Synergy Group</td>
+                                                <td><span class="pie">4,5</span></td>
+                                                <td>60%</td>
+                                                <td>Feb 28, 2024</td>
+                                                <td><a href="#"><i class="fa fa-check text-primary"></i></a></td>
+                                            </tr>
+                                            <tr>
+                                                <td>7</td>
+                                                <td>Orion Project</td>
+                                                <td>Daniel Martinez</td>
+                                                <td>0900 852147</td>
+                                                <td>Nova Technologies</td>
+                                                <td><span class="pie">3,7</span></td>
+                                                <td>35%</td>
+                                                <td>Mar 02, 2024</td>
+                                                <td><a href="#"><i class="fa fa-check text-primary"></i></a></td>
+                                            </tr>
+                                            <tr>
+                                                <td>8</td>
+                                                <td>Pioneer Project</td>
+                                                <td>Amanda Clark</td>
+                                                <td>0800 963258</td>
+                                                <td>Global Innovations</td>
+                                                <td><span class="pie">5,6</span></td>
+                                                <td>72%</td>
+                                                <td>Mar 05, 2024</td>
+                                                <td><a href="#"><i class="fa fa-check text-primary"></i></a></td>
+                                            </tr>
+                                            <tr>
+                                                <td>9</td>
+                                                <td>Nova Project</td>
+                                                <td>Chris Turner</td>
+                                                <td>0700 741852</td>
+                                                <td>Skyline Enterprises</td>
+                                                <td><span class="pie">6,8</span></td>
+                                                <td>50%</td>
+                                                <td>Mar 08, 2024</td>
+                                                <td><a href="#"><i class="fa fa-check text-primary"></i></a></td>
+                                            </tr>
+                                            <tr>
+                                                <td>10</td>
+                                                <td>Fusion Project</td>
+                                                <td>Olivia Roberts</td>
+                                                <td>0500 369147</td>
+                                                <td>Horizon Solutions</td>
+                                                <td><span class="pie">7,2</span></td>
+                                                <td>90%</td>
+                                                <td>Mar 12, 2024</td>
+                                                <td><a href="#"><i class="fa fa-check text-primary"></i></a></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                    
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            @@include('./partials/footer.html')
+
+        </div>
+
+    </div>
+
+    @@include('./partials/right-sidebar.html')
+
+    @@include('./partials/footer-scripts.html')
+
+    <!-- Flot -->
+    <script src="plugins/flot/js/jquery.flot.js"></script>
+    <script src="plugins/flot-spline/js/jquery.flot.spline.js"></script>
+
+    <!-- Peity -->
+    <script src="plugins/peity/js/jquery.peity.min.js"></script>
+    <script src="js/demo/peity-demo.js"></script>
+
+    <!-- Sparkline -->
+    <script src="plugins/jquery-sparkline/js/jquery.sparkline.min.js"></script>
+
+    <!-- Sparkline demo data  -->
+    <script src="js/demo/sparkline-demo.js"></script>
+
+    <!-- ChartJS-->
+    <script src="plugins/chartjs/js/Chart.min.js"></script>
+
+    <script src="js/pages/dashboard_4.js"></script>
+
+</body>
+
+</html>

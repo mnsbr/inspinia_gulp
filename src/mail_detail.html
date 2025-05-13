@@ -1,0 +1,190 @@
+@@include('./partials/html.html')
+
+<head>
+    @@include("./partials/title-meta.html", {"title": "Mailbox"})
+
+    @@include('./partials/head-css.html')
+</head>
+
+<body>
+
+    <div id="wrapper">
+
+        @@include('./partials/sidenav.html')
+
+        <div id="page-wrapper" class="gray-bg">
+
+            @@include('./partials/topbar.html')
+
+            <div class="wrapper wrapper-content">
+                <div class="row">
+                    <div class="col-lg-3">
+                        <div class="ibox px-3">
+                            <div class="ibox-content mailbox-content">
+                                <div class="file-manager">
+                                    <div class="d-grid mb-3">
+                                        <a class="btn btn-block btn-primary compose-mail ff-secondary fw-medium" href="mail_compose.html">Compose Mail</a>
+                                    </div>
+                                    
+                                    <h5>Folders</h5>
+                                    <ul class="folder-list mb-3" style="padding: 0">
+                                        <li><a href="mailbox.html"> <i class="fa fa-inbox "></i> Inbox <span class="label label-warning float-end">16</span> </a></li>
+                                        <li><a href="mailbox.html"> <i class="fa fa-envelope"></i> Send Mail</a></li>
+                                        <li><a href="mailbox.html"> <i class="fa fa-certificate"></i> Important</a></li>
+                                        <li><a href="mailbox.html"> <i class="fa-solid fa-file-lines"></i> Drafts <span class="label label-danger float-end">2</span></a></li>
+                                        <li><a href="mailbox.html"> <i class="fa fa-trash"></i> Trash</a></li>
+                                    </ul>
+                                    <h5 class="mt-3">Categories</h5>
+                                    <ul class="category-list" style="padding: 0">
+                                        <li><a href="#"> <i class="fa fa-circle text-primary"></i> Work </a></li>
+                                        <li><a href="#"> <i class="fa fa-circle text-danger"></i> Documents</a></li>
+                                        <li><a href="#"> <i class="fa fa-circle text-primary"></i> Social</a></li>
+                                        <li><a href="#"> <i class="fa fa-circle text-info"></i> Advertising</a></li>
+                                        <li><a href="#"> <i class="fa fa-circle text-warning"></i> Clients</a></li>
+                                    </ul>
+
+                                    <h5 class="tag-title">Labels</h5>
+                                    <ul class="tag-list" style="padding: 0">
+                                        <li><a href=""><i class="fa fa-tag"></i> Family</a></li>
+                                        <li><a href=""><i class="fa fa-tag"></i> Work</a></li>
+                                        <li><a href=""><i class="fa fa-tag"></i> Home</a></li>
+                                        <li><a href=""><i class="fa fa-tag"></i> Children</a></li>
+                                        <li><a href=""><i class="fa fa-tag"></i> Holidays</a></li>
+                                        <li><a href=""><i class="fa fa-tag"></i> Music</a></li>
+                                        <li><a href=""><i class="fa fa-tag"></i> Photography</a></li>
+                                        <li><a href=""><i class="fa fa-tag"></i> Film</a></li>
+                                    </ul>
+                                    <div class="clearfix"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-9 animated fadeInRight">
+                        <div class="mail-box-header">
+                            <div class="float-end tooltip-demo">
+                                <a href="mail_compose.html" class="btn btn-white btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Reply"><i class="fa fa-reply"></i> Reply</a>
+                                <a href="#" class="btn btn-white btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Print email"><i class="fa fa-print"></i> </a>
+                                <a href="mailbox.html" class="btn btn-white btn-sm" data-bs-toggle="tooltip" data-bs-placement="top" title="Move to trash"><i class="fa fa-trash"></i> </a>
+                            </div>
+
+                            <div class="mail-tools tooltip-demo">
+                                <h3>
+                                    <span class="font-normal">Subject: </span>Follow-up: Marketing Campaign Strategy Review
+                                </h3>
+                                <h5>
+                                    <span class="float-end font-normal mt-2 text-muted">10:15AM 02 FEB 2025</span>
+                                    <span class="font-normal">From: </span>alex.smith@corporation.com
+                                </h5>
+                            </div>
+                        </div>
+                        <div class="mail-box">
+
+
+                            <div class="mail-body">
+                                <p>
+                                    Hello Michael!
+                                    <br />
+                                    <br />
+                                    I hope you're doing well. I wanted to follow up on our discussion about the upcoming marketing campaign. We have finalized the initial draft of the strategy document, and I’d love to get your feedback before we move forward.
+                                </p>
+                                <p>
+                                    Please find the attached document outlining the key objectives, target audience, and proposed budget. Let me know if you have any suggestions or if we need to make any adjustments.
+                                </p>
+                                <p>
+                                    Looking forward to your thoughts. Let’s set up a quick call later this week to go over everything in detail. Let me know what time works best for you.
+                                </p>
+                                <p>
+                                    Best regards, <br />
+                                    Sarah Johnson
+                                </p>
+                            </div>
+
+                            <div class="mail-attachment">
+                                <p>
+                                    <span><i class="fa fa-paperclip"></i> 2 attachments - </span>
+                                    <a href="#">Download all</a>
+                                    |
+                                    <a href="#">View all images</a>
+                                </p>
+
+                                <div class="attachment">
+                                    <div class="file-box">
+                                        <div class="file">
+                                            <a href="#">
+                                                <span class="corner"></span>
+
+                                                <div class="icon">
+                                                    <i class="fa fa-file"></i>
+                                                </div>
+                                                <div class="file-name">
+                                                    Document_2025.doc
+                                                    <br />
+                                                    <small>Added: Jan 11, 2025</small>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    </div>
+                                    <div class="file-box">
+                                        <div class="file">
+                                            <a href="#">
+                                                <span class="corner"></span>
+
+                                                <div class="image">
+                                                    <img alt="image" class="img-fluid" src="img/img-1.jpg">
+                                                </div>
+                                                <div class="file-name">
+                                                    Italy street.jpg
+                                                    <br />
+                                                    <small>Added: Jan 6, 2025</small>
+                                                </div>
+                                            </a>
+
+                                        </div>
+                                    </div>
+                                    <div class="file-box">
+                                        <div class="file">
+                                            <a href="#">
+                                                <span class="corner"></span>
+
+                                                <div class="image">
+                                                    <img alt="image" class="img-fluid" src="img/img-2.jpg">
+                                                </div>
+                                                <div class="file-name">
+                                                    My feel.png
+                                                    <br />
+                                                    <small>Added: Jan 7, 2025</small>
+                                                </div>
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="clearfix"></div>
+                                </div>
+                            </div>
+                            <div class="mail-body text-end tooltip-demo">
+                                <a class="btn btn-sm btn-white" href="mail_compose.html"><i class="fa fa-reply"></i> Reply</a>
+                                <a class="btn btn-sm btn-white" href="mail_compose.html"><i class="fa fa-arrow-right"></i> Forward</a>
+                                <button title="" data-bs-placement="top" data-bs-toggle="tooltip" type="button" data-original-title="Print" class="btn btn-sm btn-white"><i class="fa fa-print"></i> Print</button>
+                                <button title="" data-bs-placement="top" data-bs-toggle="tooltip" data-original-title="Trash" class="btn btn-sm btn-white"><i class="fa fa-trash"></i> Remove</button>
+                            </div>
+                            <div class="clearfix"></div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            @@include('./partials/footer.html')
+
+        </div>
+
+    </div>
+
+    @@include('./partials/right-sidebar.html')
+
+    @@include('./partials/footer-scripts.html')
+
+</body>
+
+</html>

@@ -1,0 +1,128 @@
+@@include('./partials/html.html')
+
+<head>
+    @@include("./partials/title-meta.html", {"title": "Resizeable Panels"})
+
+    <link href="plugins/jquery-ui/css/jquery-ui.min.css" rel="stylesheet">
+
+    @@include('./partials/head-css.html')
+</head>
+
+<body>
+
+    <div id="wrapper">
+
+        @@include('./partials/sidenav.html')
+
+        <div id="page-wrapper" class="gray-bg">
+
+            @@include('./partials/topbar.html')
+
+            @@include("./partials/page-title.html", {"title":"Resizeable panels","subtitle":"Tables"})
+
+            <div class="wrapper wrapper-content animated fadeInRight">
+
+                <div class="resizable-panels">
+                    <div class="ibox">
+                        <div class="ibox-title">
+                            <h5>
+                                Resizable
+                            </h5>
+
+                            <div class="ibox-tools">
+                                <label class="label label-primary">Resize me!</label>
+                            </div>
+                        </div>
+                        <div class="ibox-content">
+                            <h2>
+                                This is simple box container nr. 1
+                            </h2>
+
+                            <p>
+                                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown
+                                printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting,
+                                remaining essentially unchanged.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="ibox">
+                        <div class="ibox-title">
+                            <h5>
+                                Resizable
+                            </h5>
+                        </div>
+                        <div class="ibox-content">
+                            <h2>
+                                This is simple box container nr. 2
+                            </h2>
+
+                            <p>
+                                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown
+                                printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting,
+                                remaining essentially unchanged.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="ibox">
+                        <div class="ibox-title">
+                            <h5>
+                                Resizable
+                            </h5>
+                        </div>
+                        <div class="ibox-content">
+                            <h2>
+                                This is simple box container nr. 3
+                            </h2>
+
+                            <p>
+                                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown
+                                printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting,
+                                remaining essentially unchanged.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="ibox">
+                        <div class="ibox-title">
+                            <h5>
+                                Resizable
+                            </h5>
+                        </div>
+                        <div class="ibox-content">
+                            <h2>
+                                This is simple box container nr. 4
+                            </h2>
+
+                            <p>
+                                Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown
+                                printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting,
+                                remaining essentially unchanged.
+                            </p>
+                        </div>
+
+                    </div>
+                    <div class="clearfix"></div>
+                </div>
+            </div>
+
+            @@include('./partials/footer.html')
+
+        </div>
+
+    </div>
+    
+    @@include('./partials/right-sidebar.html')
+
+    @@include('./partials/footer-scripts.html')
+
+    <!-- jquery UI -->
+    <script src="plugins/jquery-ui/js/jquery-ui.min.js"></script>
+
+    <!-- Touch Punch - Touch Event Support for jQuery UI -->
+    <script src="plugins/jquery-ui-touch-punch/js/jquery.ui.touch-punch.min.js"></script>
+
+    <!-- Resizeable Panels Demo js -->
+    <script src="js/demo/resizeable_panels.js"></script>
+
+</body>
+
+</html>

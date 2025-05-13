@@ -1,0 +1,128 @@
+@@include('./partials/html.html')
+
+<head>
+    @@include("./partials/title-meta.html", {"title": "c3.js"})
+
+    <!-- c3 Charts -->
+    <link href="plugins/c3/css/c3.min.css" rel="stylesheet">
+
+    @@include('./partials/head-css.html')
+</head>
+
+<body>
+
+    <div id="wrapper">
+
+        @@include('./partials/sidenav.html')
+
+        <div id="page-wrapper" class="gray-bg">
+
+            @@include('./partials/topbar.html')
+
+            @@include("./partials/page-title.html", {"title":"c3.js","subtitle":"Graphs"})
+
+            <div class="wrapper wrapper-content animated fadeInRight">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Line Chart Example
+                                    <small>With custom colors.</small>
+                                </h5>
+                            </div>
+                            <div class="ibox-content">
+                                <div>
+                                    <div id="lineChart"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Bar Chart Example</h5>
+                            </div>
+                            <div class="ibox-content">
+                                <div>
+                                    <div id="slineChart"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Polar Area</h5>
+
+                            </div>
+                            <div class="ibox-content">
+                                <div class="text-center">
+                                    <div id="scatter"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Pie </h5>
+
+                            </div>
+                            <div class="ibox-content">
+                                <div>
+                                    <div id="stocked"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Radar Chart Example</h5>
+                            </div>
+                            <div class="ibox-content">
+                                <div>
+                                    <div id="gauge"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Radar Chart Example</h5>
+                            </div>
+                            <div class="ibox-content">
+                                <div>
+                                    <div id="pie"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            @@include('./partials/footer.html')
+
+        </div>
+
+    </div>
+
+    @@include('./partials/right-sidebar.html')
+
+    @@include('./partials/footer-scripts.html')
+
+    <!-- d3 and c3 charts -->
+    <script src="plugins/d3/js/d3.min.js"></script>
+    <script src="plugins/c3/js/c3.min.js"></script>
+
+    <!-- C3 Chart Demo js -->
+    <script src="js/demo/c3.js"></script>
+
+</body>
+
+</html>

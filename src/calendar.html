@@ -1,0 +1,176 @@
+@@include('./partials/html.html')
+
+<head>
+    @@include("./partials/title-meta.html", {"title": "Calendar"})
+
+    @@include('./partials/head-css.html')
+</head>
+
+<body>
+
+    <div id="wrapper">
+
+        @@include('./partials/sidenav.html')
+
+        <div id="page-wrapper" class="gray-bg">
+
+            @@include('./partials/topbar.html')
+
+            @@include("./partials/page-title.html", {"title":"Calendar","subtitle":"App Views"})
+
+            <div class="wrapper wrapper-content animated fadeInDown">
+                <div class="row">
+                    <div class="col-lg-3">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Draggable Events</h5>
+                                <div class="ibox-tools">
+                                    <a class="collapse-link">
+                                        <i class="fa fa-chevron-up"></i>
+                                    </a>
+                                    <a class="dropdown-toggle" data-bs-toggle="dropdown" href="#">
+                                        <i class="fa fa-wrench"></i>
+                                    </a>
+                                    <ul class="dropdown-menu dropdown-user">
+                                        <li><a href="#" class="dropdown-item">Config option 1</a>
+                                        </li>
+                                        <li><a href="#" class="dropdown-item">Config option 2</a>
+                                        </li>
+                                    </ul>
+                                    <a class="close-link">
+                                        <i class="fa fa-times"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="ibox-content">
+                                <div id='external-events'>
+                                    <p>Drag a event and drop into callendar.</p>
+                                    <div class='external-event text-bg-primary'>Go to shop and buy some products.</div>
+                                    <div class='external-event text-bg-primary'>Check the new CI from Corporation.</div>
+                                    <div class='external-event text-bg-primary'>Send documents to John.</div>
+                                    <div class='external-event text-bg-primary'>Phone to Sandra.</div>
+                                    <div class='external-event text-bg-primary'>Chat with Michael.</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ibox">
+                            <div class="ibox-content">
+                                <h2 class="fs-16">Full Calendar</h2> is a jQuery plugin that provides a full-sized, drag & drop calendar like the one below. It uses AJAX to fetch events on-the-fly for each month and is
+                                easily configured to use your own feed format (an extension is provided for Google Calendar).
+                                <p class="mt-2 mb-0">
+                                    <a href="https://fullcalendar.io/" target="_blank">FullCalendar documentation</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-9">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>My Schedules </h5>
+                                <div class="ibox-tools">
+                                    <a class="collapse-link">
+                                        <i class="fa fa-chevron-up"></i>
+                                    </a>
+                                    <a class="dropdown-toggle" data-bs-toggle="dropdown" href="#">
+                                        <i class="fa fa-wrench"></i>
+                                    </a>
+                                    <ul class="dropdown-menu dropdown-user">
+                                        <li><a href="#" class="dropdown-item">Config option 1</a>
+                                        </li>
+                                        <li><a href="#" class="dropdown-item">Config option 2</a>
+                                        </li>
+                                    </ul>
+                                    <a class="close-link">
+                                        <i class="fa fa-times"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="ibox-content">
+                                <div id="calendar"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Add New Event MODAL -->
+            <div class="modal fade" id="event-modal" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <form class="needs-validation" name="event-form" id="forms-event" novalidate>
+                            <div class="modal-header">
+                                <h4 class="modal-title" id="modal-title">
+                                    Create Event
+                                </h4>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                <div class="row">
+                                    <div class="col-12">
+                                        <div class="mb-2">
+                                            <label class="control-label form-label" for="event-title">Event Name</label>
+                                            <input class="form-control" placeholder="Insert Event Name" type="text" name="title" id="event-title" required />
+                                            <div class="invalid-feedback">Please provide a valid event name</div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="mb-2">
+                                            <label class="control-label form-label" for="event-category">Category</label>
+                                            <select class="form-select" name="category" id="event-category" required>
+                                                <option value="bg-primary">Blue</option>
+                                                <option value="bg-secondary">Gray Dark</option>
+                                                <option value="bg-success">Green</option>
+                                                <option value="bg-info">Cyan</option>
+                                                <option value="bg-warning">Yellow</option>
+                                                <option value="bg-danger">Red</option>
+                                                <option value="bg-dark">Dark</option>
+                                            </select>
+                                            <div class="invalid-feedback">Please select a valid event category</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="d-flex flex-wrap align-items-center gap-2">
+                                    <button type="button" class="btn btn-danger" id="btn-delete-event">
+                                        Delete
+                                    </button>
+
+                                    <button type="button" class="btn btn-light ms-auto" data-bs-dismiss="modal">
+                                        Close
+                                    </button>
+
+                                    <button type="submit" class="btn btn-primary" id="btn-save-event">
+                                        Save
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <!-- end modal-content-->
+                </div>
+                <!-- end modal dialog-->
+            </div>
+            <!-- end modal-->
+
+            @@include('./partials/footer.html')
+
+        </div>
+
+    </div>
+
+    @@include('./partials/right-sidebar.html')
+
+    @@include('./partials/footer-scripts.html')
+
+
+    <!-- jQuery UI  -->
+    <script src="plugins/jquery-ui/js/jquery-ui.min.js"></script>
+
+    <!-- Full Calendar -->
+    <script src="plugins/fullcalendar/js/index.global.min.js"></script>
+
+    <script src="js/pages/calendar.js"></script>
+</body>
+
+</html>

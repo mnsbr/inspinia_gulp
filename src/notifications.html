@@ -1,0 +1,178 @@
+@@include('./partials/html.html')
+
+<head>
+    @@include("./partials/title-meta.html", {"title": "Notifications"})
+
+    @@include('./partials/head-css.html')
+</head>
+
+<body>
+
+    <div id="wrapper">
+
+        @@include('./partials/sidenav.html')
+
+        <div id="page-wrapper" class="gray-bg">
+
+            @@include('./partials/topbar.html')
+
+            @@include("./partials/page-title.html", {"title":"Notifications","subtitle":"UI Elements"})
+
+            <div class="wrapper wrapper-content animated fadeIn">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Alerts Styles</h5>
+                                <div class="ibox-tools">
+                                    <a class="collapse-link">
+                                        <i class="fa fa-chevron-up"></i>
+                                    </a>
+                                    <a class="dropdown-toggle" data-bs-toggle="dropdown" href="#">
+                                        <i class="fa fa-wrench"></i>
+                                    </a>
+                                    <ul class="dropdown-menu dropdown-user">
+                                        <li><a href="#" class="dropdown-item">Config option 1</a>
+                                        </li>
+                                        <li><a href="#" class="dropdown-item">Config option 2</a>
+                                        </li>
+                                    </ul>
+                                    <a class="close-link">
+                                        <i class="fa fa-times"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="ibox-content">
+                                <div class="alert alert-success">
+                                    How quickly daft jumping zebras vex. <a class="alert-link" href="#">Alert Link</a>.
+                                </div>
+                                <div class="alert alert-info">
+                                    How quickly daft jumping zebras vex. <a class="alert-link" href="#">Alert Link</a>.
+                                </div>
+                                <div class="alert alert-warning">
+                                    How quickly daft jumping zebras vex. <a class="alert-link" href="#">Alert Link</a>.
+                                </div>
+                                <div class="alert alert-danger">
+                                    How quickly daft jumping zebras vex. <a class="alert-link" href="#">Alert Link</a>.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Dismissible Alerts</h5>
+                                <div class="ibox-tools">
+                                    <a class="collapse-link">
+                                        <i class="fa fa-chevron-up"></i>
+                                    </a>
+                                    <a class="dropdown-toggle" data-bs-toggle="dropdown" href="#">
+                                        <i class="fa fa-wrench"></i>
+                                    </a>
+                                    <ul class="dropdown-menu dropdown-user">
+                                        <li><a href="#" class="dropdown-item">Config option 1</a>
+                                        </li>
+                                        <li><a href="#" class="dropdown-item">Config option 2</a>
+                                        </li>
+                                    </ul>
+                                    <a class="close-link">
+                                        <i class="fa fa-times"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="ibox-content">
+                                <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                                    <strong>Holy guacamole!</strong> You should check in on some of those fields below.
+                                    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                                </div>
+
+                                <div class="alert alert-success alert-dismissible">
+                                    A wonderful serenity has taken possession. <a class="alert-link" href="#">Alert Link</a>.
+                                    <button aria-hidden="true" data-bs-dismiss="alert" class="btn-close" type="button"></button>
+                                </div>
+                                <div class="alert alert-info alert-dismissible">
+                                    A wonderful serenity has taken possession. <a class="alert-link" href="#">Alert Link</a>.
+                                    <button aria-hidden="true" data-bs-dismiss="alert" class="btn-close" type="button"></button>
+                                </div>
+                                <div class="alert alert-warning alert-dismissible">
+                                    A wonderful serenity has taken possession. <a class="alert-link" href="#">Alert Link</a>.
+                                    <button aria-hidden="true" data-bs-dismiss="alert" class="btn-close" type="button"></button>
+                                </div>
+                                <div class="alert alert-danger alert-dismissible">
+                                    A wonderful serenity has taken possession. <a class="alert-link" href="#">Alert Link</a>.
+                                    <button aria-hidden="true" data-bs-dismiss="alert" class="btn-close" type="button"></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Tooltips and Popovers</h5>
+                                <div class="ibox-tools">
+                                    <a class="collapse-link">
+                                        <i class="fa fa-chevron-up"></i>
+                                    </a>
+                                    <a class="dropdown-toggle" data-bs-toggle="dropdown" href="#">
+                                        <i class="fa fa-wrench"></i>
+                                    </a>
+                                    <ul class="dropdown-menu dropdown-user">
+                                        <li><a href="#" class="dropdown-item">Config option 1</a>
+                                        </li>
+                                        <li><a href="#" class="dropdown-item">Config option 2</a>
+                                        </li>
+                                    </ul>
+                                    <a class="close-link">
+                                        <i class="fa fa-times"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="ibox-content text-center">
+                                <h4>Tooltip Demo <small>Background color more gentle.</small></h4>
+                                <div class="tooltip-demo">
+                                    <button type="button" class="btn btn-default" data-bs-toggle="tooltip" data-bs-placement="left" title="Tooltip on left">Tooltip on left</button>
+                                    <button type="button" class="btn btn-default" data-bs-toggle="tooltip" data-bs-placement="top" title="Tooltip on top">Tooltip on top</button>
+                                    <button type="button" class="btn btn-default" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Tooltip on bottom">Tooltip on bottom</button>
+                                    <button type="button" class="btn btn-default" data-bs-toggle="tooltip" data-bs-placement="right" title="Tooltip on right">Tooltip on right</button>
+                                </div>
+                                <br>
+                                <h4>Clickable Popover Demo</h4>
+                                <div class="tooltip-demo text-center">
+                                    <button type="button" class="btn btn-primary" data-bs-toggle="popover" data-bs-placement="left" data-bs-title="Vivamus sagittis lacus vel augue laoreet rutrum faucibus.">
+                                        Popover on left
+                                    </button>
+                                    <button type="button" class="btn btn-primary" data-bs-toggle="popover" data-bs-placement="top" data-bs-title="Vivamus sagittis lacus vel augue laoreet rutrum faucibus.">
+                                        Popover on top
+                                    </button>
+                                    <button type="button" class="btn btn-primary" data-bs-toggle="popover" data-bs-placement="bottom" data-bs-title="Vivamus sagittis lacus vel augue laoreet rutrum faucibus.">
+                                        Popover on bottom
+                                    </button>
+                                    <button type="button" class="btn btn-primary" data-bs-toggle="popover" data-bs-placement="right" data-bs-title="Vivamus sagittis lacus vel augue laoreet rutrum faucibus.">
+                                        Popover on right
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+
+            @@include('./partials/footer.html')
+
+        </div>
+
+    </div>
+
+    @@include('./partials/right-sidebar.html')
+
+
+    @@include('./partials/footer-scripts.html')
+
+</body>
+
+</html>

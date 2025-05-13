@@ -1,0 +1,111 @@
+@@include('./partials/html.html')
+
+<head>
+    @@include("./partials/title-meta.html", {"title": "Chartist"})
+
+    <link href="plugins/chartist/css/chartist.min.css" rel="stylesheet">
+
+    @@include('./partials/head-css.html')
+</head>
+
+<body>
+    <div id="wrapper">
+
+        @@include('./partials/sidenav.html')
+
+        <div id="page-wrapper" class="gray-bg">
+
+            @@include('./partials/topbar.html')
+
+            @@include("./partials/page-title.html", {"title":"Chartist","subtitle":"Graphs"})
+
+            <div class="wrapper wrapper-content animated fadeInRight">
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Simple line chart
+                                </h5>
+                            </div>
+                            <div class="ibox-content">
+                                <div id="ct-chart1" class="ct-perfect-fourth"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Line scatter diagram</h5>
+                            </div>
+                            <div class="ibox-content">
+                                <div id="ct-chart2" class="ct-perfect-fourth"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Stacked bar chart</h5>
+                            </div>
+                            <div class="ibox-content">
+                                <div id="ct-chart3" class="ct-perfect-fourth"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Horizontal bar chart </h5>
+                            </div>
+                            <div class="ibox-content">
+                                <div id="ct-chart4" class="ct-perfect-fourth"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Simple pie chart</h5>
+                            </div>
+                            <div class="ibox-content">
+                                <div id="ct-chart5" class="ct-perfect-fourth"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Gauge chart </h5>
+                            </div>
+                            <div class="ibox-content">
+                                <div id="ct-chart6" class="ct-perfect-fourth"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            @@include('./partials/footer.html')
+
+        </div>
+
+    </div>
+
+    @@include('./partials/right-sidebar.html')
+
+
+
+    @@include('./partials/footer-scripts.html')
+
+    <!-- Chartist -->
+    <script src="plugins/chartist/js/chartist.min.js"></script>
+
+    <script src="js/demo/graph_chartist.js"></script>
+
+</body>
+
+</html>

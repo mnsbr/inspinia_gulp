@@ -1,0 +1,411 @@
+@@include('./partials/html.html')
+
+<head>
+    @@include("./partials/title-meta.html", {"title": "Profile 2"})
+
+    @@include('./partials/head-css.html')
+</head>
+
+<body>
+
+    <div id="wrapper">
+
+        @@include('./partials/sidenav.html')
+
+        <div id="page-wrapper" class="gray-bg">
+
+            @@include('./partials/topbar.html')
+
+            @@include("./partials/page-title.html", {"title":"Profile","subtitle":"App Views"})
+
+            <div class="wrapper wrapper-content animated fadeInRight">
+
+
+                <div class="row mb-3 mt-3">
+                    <div class="col-md-6">
+
+                        <div class="profile-image">
+                            <img src="img/users/avatar-1.jpg" class="rounded-circle circle-border mb-3" alt="profile">
+                        </div>
+                        <div class="profile-info">
+                            <div class="">
+                                <h2 class="mt-0 mb-2">
+                                    Alex Smith
+                                </h2>
+                                <h4>Founder of Groupeq</h4>
+                                <small>
+                                    Hello! I'm a passionate designer with a keen eye for detail and a love for creating visually compelling experiences. With a strong background in Product design, I specialize in blending creativity with functionality to bring ideas to life.
+                                </small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3">
+                        <table class="table small mb-1">
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <strong>142</strong> Projects
+                                    </td>
+                                    <td>
+                                        <strong>22</strong> Followers
+                                    </td>
+
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <strong>61</strong> Comments
+                                    </td>
+                                    <td>
+                                        <strong>54</strong> Articles
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <strong>154</strong> Tags
+                                    </td>
+                                    <td>
+                                        <strong>32</strong> Friends
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="col-md-3">
+                        <small>Sales in last 24h</small>
+                        <h2 class="m-0">206 480</h2>
+                        <div id="sparkline1"></div>
+                    </div>
+
+
+                </div>
+                <div class="row">
+
+                    <div class="col-lg-3">
+
+                        <div class="ibox">
+                            <div class="ibox-content">
+                                <h3>About Alex Smith</h3>
+
+                                <p class="small">
+                                    There are many variations of passages of Lorem Ipsum available, but the majority have
+                                    suffered alteration in some form, by injected humour, or randomised words which don't.
+                                    <br />
+                                    <br />
+                                    If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't
+                                    anything embarrassing
+                                </p>
+
+                                <p class="small font-bold mb-0">
+                                    <span><i class="fa fa-circle text-primary"></i> Online status</span>
+                                </p>
+
+                            </div>
+                        </div>
+
+                        <div class="ibox">
+                            <div class="ibox-content">
+                                <h3>Followers and Friends</h3>
+                                <p class="small">
+                                    If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't
+                                    anything embarrassing
+                                </p>
+                                <div class="user-friends">
+                                    <a href=""><img alt="image" class="rounded-circle" src="img/users/avatar-2.jpg"></a>
+                                    <a href=""><img alt="image" class="rounded-circle" src="img/users/avatar-3.jpg"></a>
+                                    <a href=""><img alt="image" class="rounded-circle" src="img/users/avatar-4.jpg"></a>
+                                    <a href=""><img alt="image" class="rounded-circle" src="img/users/avatar-5.jpg"></a>
+                                    <a href=""><img alt="image" class="rounded-circle" src="img/users/avatar-6.jpg"></a>
+                                    <a href=""><img alt="image" class="rounded-circle" src="img/users/avatar-7.jpg"></a>
+                                    <a href=""><img alt="image" class="rounded-circle" src="img/users/avatar-8.jpg"></a>
+                                    <a href=""><img alt="image" class="rounded-circle" src="img/users/avatar-9.jpg"></a>
+                                    <a href=""><img alt="image" class="rounded-circle" src="img/users/avatar-10.jpg"></a>
+                                    <a href=""><img alt="image" class="rounded-circle" src="img/users/avatar-1.jpg"></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="ibox">
+                            <div class="ibox-content">
+                                <h3 class="mb-3">Personal Friends</h3>
+                                <ul class="list-unstyled file-list mb-0">
+                                    <li><a href=""><i class="fa fa-file"></i> Project_document.docx</a></li>
+                                    <li><a href=""><i class="fa fa-file-picture-o"></i> Logo_zender_company.jpg</a></li>
+                                    <li><a href=""><i class="fa fa-stack-exchange"></i> Email_from_Alex.mln</a></li>
+                                    <li><a href=""><i class="fa fa-file"></i> Contract_20_11_2025.docx</a></li>
+                                    <li><a href=""><i class="fa-regular fa-file-powerpoint"></i> Presentation.pptx</a></li>
+                                    <li><a href=""><i class="fa fa-file"></i> 10_08_2025.docx</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="ibox">
+                            <div class="ibox-content">
+                                <h3>Private message</h3>
+
+                                <p class="small">
+                                    Send private message to Alex Smith
+                                </p>
+
+                                <div class="form-group">
+                                    <label>Subject</label>
+                                    <input type="email" class="form-control" placeholder="Message subject">
+                                </div>
+                                <div class="form-group">
+                                    <label>Message</label>
+                                    <textarea class="form-control" placeholder="Your message" rows="3"></textarea>
+                                </div>
+                                <div class="d-grid">
+                                    <button class="btn btn-primary btn-block">Send</button>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="col-lg-5">
+
+                        <div class="social-feed-box">
+
+                            <div class="float-end social-action dropdown">
+                                <button data-bs-toggle="dropdown" class="dropdown-toggle btn-white">
+                                </button>
+                                <ul class="dropdown-menu mt-1">
+                                    <li><a href="#" class="dropdown-item">Settings</a></li>
+                                </ul>
+                            </div>
+                            <div class="social-avatar">
+                                <a href="" class="float-start">
+                                    <img alt="image" src="img/users/avatar-4.jpg">
+                                </a>
+                                <div class="media-body">
+                                    <a href="#">
+                                        Jessica Parker
+                                    </a>
+                                    <small class="text-muted">Today 2:45 pm - 15.07.2025</small>
+                                </div>
+                            </div>
+                            <div class="social-body">
+                                <p>
+                                    Just wrapped up an exciting design project! Creating something visually stunning while ensuring usability is always a challenge, but the results are worth it. Can't wait to share more soon!
+                                </p>
+                        
+                                <div class="btn-group">
+                                    <button class="btn btn-white btn-xs"><i class="fa fa-thumbs-up"></i> Like</button>
+                                    <button class="btn btn-white btn-xs"><i class="fa fa-comments"></i> Comment</button>
+                                    <button class="btn btn-white btn-xs"><i class="fa fa-share"></i> Share</button>
+                                </div>
+                            </div>
+                            <div class="social-footer">
+                                <div class="social-comment">
+                                    <a href="" class="float-start">
+                                        <img alt="image" src="img/users/avatar-5.jpg">
+                                    </a>
+                                    <div class="media-body">
+                                        <a href="#">
+                                            David Smith
+                                        </a>
+                                        Looks amazing! Can't wait to see the final design.
+                                        <br />
+                                        <a href="#" class="small"><i class="fa fa-thumbs-up"></i> 34 Likes</a> -
+                                        <small class="text-muted">15.07.2025</small>
+                                    </div>
+                                </div>
+                        
+                                <div class="social-comment">
+                                    <a href="" class="float-start">
+                                        <img alt="image" src="img/users/avatar-6.jpg">
+                                    </a>
+                                    <div class="media-body">
+                                        <a href="#">
+                                            Emily Johnson
+                                        </a>
+                                        Love the creativity! Keep up the great work.
+                                        <br />
+                                        <a href="#" class="small"><i class="fa fa-thumbs-up"></i> 19 Likes</a> -
+                                        <small class="text-muted">15.07.2025</small>
+                                    </div>
+                                </div>
+                        
+                                <div class="social-comment">
+                                    <a href="" class="float-start">
+                                        <img alt="image" src="img/users/avatar-7.jpg">
+                                    </a>
+                                    <div class="media-body">
+                                        <textarea class="form-control" placeholder="Write a comment..."></textarea>
+                                    </div>
+                                </div>
+                        
+                            </div>
+                        
+                        </div>
+                        
+
+                        <div class="social-feed-box">
+                            <div class="float-end social-action dropdown">
+                                <button data-bs-toggle="dropdown" class="dropdown-toggle btn-white"></button>
+                                <ul class="dropdown-menu mt-1">
+                                    <li><a href="#" class="dropdown-item">Settings</a></li>
+                                </ul>
+                            </div>
+                            <div class="social-avatar">
+                                <a href="" class="float-start">
+                                    <img alt="image" src="img/users/avatar-9.jpg">
+                                </a>
+                                <div class="media-body">
+                                    <a href="#">
+                                        Michael Carter
+                                    </a>
+                                    <small class="text-muted">Today 2:15 PM - 26.02.2025</small>
+                                </div>
+                            </div>
+                            <div class="social-body">
+                                <p>
+                                    Excited to share my latest UI/UX project! Spent weeks refining the details, and I’m proud of the final outcome. 
+                                    What do you think? Feedback is always welcome! 🚀✨
+                                </p>
+                                <p>
+                                    The project focuses on creating an intuitive experience for users while maintaining a sleek and modern design.
+                                    Simplicity, accessibility, and responsiveness were key aspects of this redesign.
+                                </p>
+                                <img src="img/img-3.jpg" class="img-fluid">
+                                <div class="btn-group">
+                                    <button class="btn btn-white btn-xs"><i class="fa fa-thumbs-up"></i> Like</button>
+                                    <button class="btn btn-white btn-xs"><i class="fa fa-comments"></i> Comment</button>
+                                    <button class="btn btn-white btn-xs"><i class="fa fa-share"></i> Share</button>
+                                </div>
+                            </div>
+                            <div class="social-footer">
+                                <div class="social-comment">
+                                    <a href="" class="float-start">
+                                        <img alt="image" src="img/users/avatar-5.jpg">
+                                    </a>
+                                    <div class="media-body">
+                                        <a href="#">
+                                            Emily Roberts
+                                        </a>
+                                        Love the clean design! The typography and spacing feel perfect. Would love to see a dark mode version! 🔥
+                                        <br />
+                                        <a href="#" class="small"><i class="fa fa-thumbs-up"></i> 42 Likes</a> - 
+                                        <small class="text-muted">26.02.2025</small>
+                                    </div>
+                                </div>
+                        
+                                <div class="social-comment">
+                                    <a href="" class="float-start">
+                                        <img alt="image" src="img/users/avatar-6.jpg">
+                                    </a>
+                                    <div class="media-body">
+                                        <a href="#">
+                                            Jason Miller
+                                        </a>
+                                        Impressive work! The layout feels intuitive, and the contrast is just right. Keep it up! 👏
+                                        <br />
+                                        <a href="#" class="small"><i class="fa fa-thumbs-up"></i> 35 Likes</a> - 
+                                        <small class="text-muted">25.02.2025</small>
+                                    </div>
+                                </div>
+                        
+                                <div class="social-comment">
+                                    <a href="" class="float-start">
+                                        <img alt="image" src="img/users/avatar-7.jpg">
+                                    </a>
+                                    <div class="media-body">
+                                        <textarea class="form-control" placeholder="Write a comment..."></textarea>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    <div class="col-lg-4 mb-3">
+                        <div id="vertical-timeline" class="vertical-container light-timeline m-0">
+                            <div class="vertical-timeline-block">
+                                <div class="vertical-timeline-icon text-bg-primary">
+                                    <i class="fa fa-calendar"></i>
+                                </div>
+                                <div class="vertical-timeline-content">
+                                    <h2>Project Kickoff Meeting</h2>
+                                    <p>Discussing project objectives, timelines, and key deliverables with the team. Sarah, please prepare an overview of our client requirements.</p>
+                                    <a href="#" class="btn btn-sm btn-primary"> More details</a>
+                                    <span class="vertical-date">
+                                        Today <br>
+                                        <small>Feb 26</small>
+                                    </span>
+                                </div>
+                            </div>
+                        
+                            <div class="vertical-timeline-block">
+                                <div class="vertical-timeline-icon text-bg-success">
+                                    <i class="fa fa-envelope"></i>
+                                </div>
+                                <div class="vertical-timeline-content">
+                                    <h2>Send Proposal to Client</h2>
+                                    <p>Finalized and reviewed the project proposal for submission. Waiting for client feedback and approval.</p>
+                                    <a href="#" class="btn btn-sm btn-success"> View Proposal</a>
+                                    <span class="vertical-date">
+                                        Today <br>
+                                        <small>Feb 26</small>
+                                    </span>
+                                </div>
+                            </div>
+                        
+                            <div class="vertical-timeline-block">
+                                <div class="vertical-timeline-icon text-bg-info">
+                                    <i class="fa fa-coffee"></i>
+                                </div>
+                                <div class="vertical-timeline-content">
+                                    <h2>Team Coffee Break</h2>
+                                    <p>Taking a short break after an intense brainstorming session. A fresh mind leads to fresh ideas!</p>
+                                    <a href="#" class="btn btn-sm btn-info">See Photos</a>
+                                    <span class="vertical-date"> Yesterday <br><small>Feb 25</small></span>
+                                </div>
+                            </div>
+                        
+                            <div class="vertical-timeline-block">
+                                <div class="vertical-timeline-icon text-bg-warning">
+                                    <i class="fa fa-video-camera"></i>
+                                </div>
+                                <div class="vertical-timeline-content">
+                                    <h2>Client Video Call</h2>
+                                    <p>Had a productive discussion with the client regarding design updates and next steps for the project.</p>
+                                    <span class="vertical-date">Yesterday <br><small>Feb 25</small></span>
+                                </div>
+                            </div>
+                        
+                            <div class="vertical-timeline-block">
+                                <div class="vertical-timeline-icon text-bg-primary">
+                                    <i class="fa fa-comments"></i>
+                                </div>
+                                <div class="vertical-timeline-content">
+                                    <h2>Slack Discussion with Development Team</h2>
+                                    <p>Going over integration challenges and aligning our design elements with backend functionality.</p>
+                                    <span class="vertical-date">Yesterday <br><small>Feb 25</small></span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+
+                </div>
+
+            </div>
+
+            @@include('./partials/footer.html')
+
+        </div>
+
+    </div>
+    
+    @@include('./partials/right-sidebar.html')
+
+    @@include('./partials/footer-scripts.html')
+
+    <!-- Sparkline -->
+    <script src="plugins/jquery-sparkline/js/jquery.sparkline.min.js"></script>
+
+    <script src="js/pages/profile.js"></script>
+
+</body>
+
+</html>

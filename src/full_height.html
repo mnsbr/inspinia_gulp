@@ -1,0 +1,552 @@
+@@include('./partials/html.html')
+
+<head>
+    @@include("./partials/title-meta.html", {"title": "Outlook View"})
+
+    @@include('./partials/head-css.html')
+</head>
+
+<body>
+
+    <div id="wrapper">
+
+        @@include('./partials/sidenav.html')
+
+        <div id="page-wrapper" class="gray-bg">
+
+            @@include('./partials/topbar.html')
+
+            @@include("./partials/page-title.html", {"title":"Outlook View","subtitle":"Layouts"})
+
+            <div class="fh-breadcrumb">
+
+                <div class="fh-column">
+                    <div style="height: calc(100vh - 190px);" data-simplebar>
+                        <ul class="list-group elements-list">
+                            <li class="list-group-item">
+                                <a class="nav-link active" data-bs-toggle="tab" href="#tab-1">
+                                    <small class="float-end text-muted"> 16.02.2025</small>
+                                    <span class="ff-secondary fw-semibold">Ann Smith</span>
+                                    <div class="small mt-1">
+                                        <p>
+                                            Survived not only five centuries, but also the leap scrambled it to make.
+                                        </p>
+                                        <p class="mb-0">
+                                            <i class="fa-solid fa-location-dot"></i> Riviera State 32/106
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="list-group-item">
+                                <a class="nav-link" data-bs-toggle="tab" href="#tab-2">
+                                    <small class="float-end text-muted"> 11.10.2025</small>
+                                    <span class="ff-secondary fw-semibold">Paul Morgan</span>
+                                    <div class="small mt-1">
+                                        <p class="mb-1">
+                                            There are many variations of passages of Lorem Ipsum.
+                                            <br />
+                                        </p>
+                                        <p class="mb-0">
+
+                                            <span class="label float-end label-primary">SPECIAL</span>
+                                            <i class="fa-solid fa-location-dot"></i> California 10F/32
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="list-group-item">
+                                <a class="nav-link" data-bs-toggle="tab" href="#tab-3">
+                                    <small class="float-end text-muted"> 08.04.2025</small>
+                                    <span class="ff-secondary fw-semibold">Michael Jackson</span>
+                                    <div class="small mt-1">
+                                        <p class="mb-1">
+                                            Look even slightly believable. If you are going to use a passage of.
+                                        </p>
+                                        <p class="mb-0">
+                                            <i class="fa-solid fa-location-dot"></i> Berlin 120R/15
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="list-group-item">
+                                <a class="nav-link" data-bs-toggle="tab" href="#tab-4">
+                                    <small class="float-end text-muted"> 16.02.2025</small>
+                                    <span class="ff-secondary fw-semibold">Mark Smith</span>
+                                    <div class="small mt-1">
+                                        <p class="mb-1">
+                                            It was popularised in the 1960s with the release of Letraset sheets
+                                        </p>
+                                        <p class="mb-0">
+                                            <i class="fa-solid fa-location-dot"></i> San Francisko 12/100
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="list-group-item">
+                                <a class="nav-link" data-bs-toggle="tab" href="#tab-1">
+                                    <small class="float-end text-muted"> 21.04.2025</small>
+                                    <span class="ff-secondary fw-semibold">Monica Novak</span>
+                                    <div class="small mt-1">
+                                        <p class="mb-1">
+                                            Printer took a galley of type and scrambled.
+                                        </p>
+                                        <p class="mb-0">
+                                            <i class="fa-solid fa-location-dot"></i> New York 15/43
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="list-group-item">
+                                <a class="nav-link" data-bs-toggle="tab" href="#tab-2">
+                                    <small class="float-end text-muted"> 03.12.2025</small>
+                                    <span class="ff-secondary fw-semibold">Jack Smith</span>
+                                    <div class="small mt-1">
+                                        <p class="mb-1">
+                                            Also the leap into electronic typesetting, remaining.
+                                        </p>
+                                        <p class="mb-0">
+                                            <i class="fa-solid fa-location-dot"></i> Sant Fe 10/106
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="list-group-item">
+                                <a class="nav-link" data-bs-toggle="tab" href="#tab-3">
+                                    <small class="float-end text-muted"> 08.04.2025</small>
+                                    <span class="ff-secondary fw-semibold">Michael Jackson</span>
+                                    <div class="small mt-1">
+                                        <p class="mb-1">
+                                            Look even slightly believable. If you are going to use a passage of.
+                                        </p>
+                                        <p class="mb-0">
+                                            <i class="fa-solid fa-location-dot"></i> Berlin 120R/15
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="list-group-item">
+                                <a class="nav-link" data-bs-toggle="tab" href="#tab-4">
+                                    <small class="float-end text-muted"> 16.02.2025</small>
+                                    <span class="ff-secondary fw-semibold">Mark Smith</span>
+                                    <div class="small mt-1">
+                                        <p class="mb-1">
+                                            It was popularised in the 1960s with the release of Letraset sheets
+                                        </p>
+                                        <p class="mb-0">
+                                            <i class="fa-solid fa-location-dot"></i> San Francisko 12/100
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="list-group-item">
+                                <a class="nav-link" data-bs-toggle="tab" href="#tab-1">
+                                    <small class="float-end text-muted"> 21.04.2025</small>
+                                    <span class="ff-secondary fw-semibold">Monica Novak</span>
+                                    <div class="small mt-1">
+                                        <p class="mb-1">
+                                            Printer took a galley of type and scrambled.
+                                        </p>
+                                        <p class="mb-0">
+                                            <i class="fa-solid fa-location-dot"></i> New York 15/43
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="full-height">
+                    <div class="white-bg border-start" style="height: calc(100vh - 190px);" data-simplebar>
+                        <div class="element-detail-box">
+
+                            <div class="tab-content">
+                                <div id="tab-1" class="tab-pane">
+
+                                    <div class="float-end">
+                                        <div class="tooltip-demo">
+                                            <button class="btn btn-white btn-xs" data-bs-toggle="tooltip" data-bs-placement="left" title="Plug this message"><i class="fa fa-plug"></i> Plug it</button>
+                                            <button class="btn btn-white btn-xs" data-bs-toggle="tooltip" data-bs-placement="top" title="Mark as read"><i class="fa fa-eye"></i> </button>
+                                            <button class="btn btn-white btn-xs" data-bs-toggle="tooltip" data-bs-placement="top" title="" data-original-title="Mark as important"><i class="fa fa-exclamation"></i> </button>
+                                            <button class="btn btn-white btn-xs" data-bs-toggle="tooltip" data-bs-placement="top" title="" data-original-title="Move to trash"><i class="fa fa-trash"></i> </button>
+                                        </div>
+                                    </div>
+                                    <div class="small text-muted">
+                                        <i class="fa-regular fa-clock"></i> Friday, 12 April 2025, 12:32 am
+                                    </div>
+
+                                    <h1>
+                                        Their separate existence is a myth
+                                    </h1>
+
+                                    <p>
+                                        The new common language will be more simple and regular than the existing European languages. It will be as simple as Occidental; in fact, it will be Occidental. To an English person, it will seem like simplified English, as a skeptical Cambridge friend of mine told me what Occidental is.
+                                    </p>
+                                    <p>
+                                        The European languages are members of the same family. Their separate existence is a myth. For science, music, sport, etc, Europe uses the same vocabulary. The languages only differ in their grammar, their pronunciation and their most common words.
+                                    </p>
+                                    <p>
+                                        The bedding was hardly able to cover it and seemed ready to slide off any moment. His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked. "What's happened to me?" he thought. It wasn't a dream. His room, a proper human room although a little too small, lay peacefully between its four familiar walls.
+                                    </p>
+
+                                    <p>
+                                        The European languages are members of the same family. Their separate existence is a myth. For science, music, sport, etc, Europe uses the same vocabulary.
+                                    </p>
+                                    <p>
+                                        The new common language will be more simple and regular than the existing European languages. It will be as simpl.
+                                    </p>
+                                    <p>
+                                        To achieve this, it would be necessary to have uniform grammar, pronunciation and more common words. If several languages coalesce, the grammar of the resulting language is more simple and regular than that of the individual languages. The new common language will be more simple and regular than the existing European languages. It will be as simple as Occidental; in fact, it will be Occidental. To an English person, it will seem like simplified English, as a skeptical Cambridge friend of mine told me what Occidental is.
+                                    </p>
+                                    <p>
+                                        The bedding was hardly able to cover it and seemed ready to slide off any moment. His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked. "What's happened to me?" he thought. It wasn't a dream. His room, a proper human room although a little too small, lay peacefully between its four familiar walls.
+                                    </p>
+                                    <p>
+                                        It will be as simple as Occidental; in fact, it will be Occidental. To an English person, it will seem like simplified English, as a skeptical Cambridge friend of mine told me what Occidental is. The European languages are members of the same family. Their separate existence is a myth. For science, music, sport, etc, Europe uses the same vocabulary. The languages only differ in their grammar, their pronunciation and their most common words.
+                                    </p>
+
+                                    <p>
+                                        The European languages are members of the same family. Their separate existence is a myth. For science, music, sport, etc, Europe uses the same vocabulary.
+                                    </p>
+                                    <p>
+                                        To achieve this, it would be necessary to have uniform grammar, pronunciation and more common words. If several languages coalesce, the grammar of the resulting language is more simple and regular than that of the individual languages. The new common language will be more simple and regular than the existing European languages. It will be as simple as Occidental; in fact, it will be Occidental. To an English person, it will seem like simplified English, as a skeptical Cambridge friend of mine told me what Occidental is.
+                                    </p>
+                                    <p class="small">
+                                        <strong>Best regards, Anthony Smith </strong>
+                                    </p>
+
+                                    <div class="mt-3">
+                                        <p>
+                                            <span><i class="fa fa-paperclip"></i> 2 attachments - </span>
+                                            <a href="#">Download all</a>
+                                            |
+                                            <a href="#">View all images</a>
+                                        </p>
+
+                                        <div class="attachment">
+                                            <div class="file-box">
+                                                <div class="file">
+                                                    <a href="#">
+                                                        <span class="corner"></span>
+
+                                                        <div class="icon">
+                                                            <i class="fa fa-file"></i>
+                                                        </div>
+                                                        <div class="file-name">
+                                                            Document_2025.doc
+                                                            <br>
+                                                            <small>Added: Jan 11, 2025</small>
+                                                        </div>
+                                                    </a>
+                                                </div>
+
+                                            </div>
+                                            <div class="file-box">
+                                                <div class="file">
+                                                    <a href="#">
+                                                        <span class="corner"></span>
+
+                                                        <div class="icon">
+                                                            <i class="fa fa-line-chart"></i>
+                                                        </div>
+                                                        <div class="file-name">
+                                                            Seels_2025.xls
+                                                            <br>
+                                                            <small>Added: May 13, 2025</small>
+                                                        </div>
+                                                    </a>
+                                                </div>
+
+                                            </div>
+                                            <div class="clearfix"></div>
+                                        </div>
+                                    </div>
+
+                                </div>
+
+                                <div id="tab-2" class="tab-pane active">
+                                    <div class="float-end">
+                                        <div class="tooltip-demo">
+                                            <button class="btn btn-white btn-xs" data-bs-toggle="tooltip" data-bs-placement="left" title="Plug this message"><i class="fa fa-plug"></i> Plug it</button>
+                                            <button class="btn btn-white btn-xs" data-bs-toggle="tooltip" data-bs-placement="top" title="Mark as read"><i class="fa fa-eye"></i> </button>
+                                            <button class="btn btn-white btn-xs" data-bs-toggle="tooltip" data-bs-placement="top" title="" data-original-title="Mark as important"><i class="fa fa-exclamation"></i> </button>
+                                            <button class="btn btn-white btn-xs" data-bs-toggle="tooltip" data-bs-placement="top" title="" data-original-title="Move to trash"><i class="fa fa-trash"></i> </button>
+
+                                        </div>
+                                    </div>
+                                    <div class="small text-muted">
+                                        <i class="fa-regular fa-clock"></i> Monday, 21 May 2025, 10:32 am
+                                    </div>
+
+                                    <h2 class="fs-18 mb-3">
+                                        The European languages - same family.
+                                    </h2>
+
+                                    <p>
+                                        One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.
+                                    </p>
+                                    <p>
+                                        The bedding was hardly able to cover it and seemed ready to slide off any moment. His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked. "What's happened to me?" he thought. It wasn't a dream. His room, a proper human room although a little too small, lay peacefully between its four familiar walls.
+                                    </p>
+
+                                    <p>
+                                        The European languages are members of the same family. Their separate existence is a myth. For science, music, sport, etc, Europe uses the same vocabulary.
+                                    </p>
+                                    <p>
+                                        To achieve this, it would be necessary to have uniform grammar, pronunciation and more common words. If several languages coalesce, the grammar of the resulting language is more simple and regular than that of the individual languages. The new common language will be more simple and regular than the existing European languages. It will be as simple as Occidental; in fact, it will be Occidental. To an English person, it will seem like simplified English, as a skeptical Cambridge friend of mine told me what Occidental is.
+                                    </p>
+                                    <p>
+                                        The bedding was hardly able to cover it and seemed ready to slide off any moment. His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked. "What's happened to me?" he thought. It wasn't a dream. His room, a proper human room although a little too small, lay peacefully between its four familiar walls.
+                                    </p>
+
+                                    <p>
+                                        The European languages are members of the same family. Their separate existence is a myth. For science, music, sport, etc, Europe uses the same vocabulary.
+                                    </p>
+                                    <p>
+                                        To achieve this, it would be necessary to have uniform grammar, pronunciation and more common words. If several languages coalesce, the grammar of the resulting language is more simple and regular than that of the individual languages. The new common language will be more simple and regular than the existing European languages. It will be as simple as Occidental; in fact, it will be Occidental. To an English person, it will seem like simplified English, as a skeptical Cambridge friend of mine told me what Occidental is.
+                                    </p>
+                                    <p class="small">
+                                        <strong>Best regards, Anthony Smith </strong>
+                                    </p>
+
+                                    <div class="mt-3">
+                                        <p>
+                                            <span><i class="fa fa-paperclip"></i> 2 attachments - </span>
+                                            <a href="#">Download all</a>
+                                            |
+                                            <a href="#">View all images</a>
+                                        </p>
+
+                                        <div class="attachment">
+                                            <div class="file-box">
+                                                <div class="file">
+                                                    <a href="#">
+                                                        <span class="corner"></span>
+
+                                                        <div class="icon">
+                                                            <i class="fa fa-file"></i>
+                                                        </div>
+                                                        <div class="file-name">
+                                                            Document_2025.doc
+                                                            <br>
+                                                            <small>Added: Jan 11, 2025</small>
+                                                        </div>
+                                                    </a>
+                                                </div>
+
+                                            </div>
+                                            <div class="file-box">
+                                                <div class="file">
+                                                    <a href="#">
+                                                        <span class="corner"></span>
+
+                                                        <div class="icon">
+                                                            <i class="fa fa-line-chart"></i>
+                                                        </div>
+                                                        <div class="file-name">
+                                                            Seels_2025.xls
+                                                            <br>
+                                                            <small>Added: May 13, 2025</small>
+                                                        </div>
+                                                    </a>
+                                                </div>
+
+                                            </div>
+                                            <div class="clearfix"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div id="tab-3" class="tab-pane">
+                                    <div class="float-end">
+                                        <div class="tooltip-demo">
+                                            <button class="btn btn-white btn-xs" data-bs-toggle="tooltip" data-bs-placement="left" title="Plug this message"><i class="fa fa-plug"></i> Plug it</button>
+                                            <button class="btn btn-white btn-xs" data-bs-toggle="tooltip" data-bs-placement="top" title="Mark as read"><i class="fa fa-eye"></i> </button>
+                                            <button class="btn btn-white btn-xs" data-bs-toggle="tooltip" data-bs-placement="top" title="" data-original-title="Mark as important"><i class="fa fa-exclamation"></i> </button>
+                                            <button class="btn btn-white btn-xs" data-bs-toggle="tooltip" data-bs-placement="top" title="" data-original-title="Move to trash"><i class="fa fa-trash"></i> </button>
+
+                                        </div>
+                                    </div>
+                                    <div class="small text-muted">
+                                        <i class="fa-regular fa-clock"></i> Tuesday, 15 May 2025, 10:32 am
+                                    </div>
+
+                                    <h1>
+                                        To take a trivial example
+                                    </h1>
+
+                                    <p>
+                                        But who has any right to find fault with a man who chooses to enjoy a pleasure that has no annoying consequences, or one who avoids a pain that produces no resultant pleasure? On the other hand, we denounce with righteous indignation and dislike men who are so beguiled and demoralized by the charms of pleasure of the moment, so blinded by desire, that they cannot foresee the pain and trouble that are bound to ensue; and equal blame belongs to those who fail in their duty through weakness of will, which is the same as saying through shrinking from toil and pain.
+                                    </p>
+                                    <p>
+                                        The bedding was hardly able to cover it and seemed ready to slide off any moment. His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked. "What's happened to me?" he thought. It wasn't a dream. His room, a proper human room although a little too small, lay peacefully between its four familiar walls.
+                                    </p>
+
+                                    <p>
+                                        he wise man therefore always holds in these matters to this principle of selection: he rejects pleasures to secure other greater pleasures, or else he endures pains to avoid worse pains.But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and.
+                                    </p>
+                                    <p>
+                                        To achieve this, it would be necessary to have uniform grammar, pronunciation and more common words. If several languages coalesce, the grammar of the resulting language is more simple and regular than that of the individual languages. The new common language will be more simple and regular than the existing European languages. It will be as simple as Occidental; in fact, it will be Occidental. To an English person, it will seem like simplified English, as a skeptical Cambridge friend of mine told me what Occidental is.
+                                    </p>
+
+                                    <p>
+                                        The European languages are members of the same family. Their separate existence is a myth. For science, music, sport, etc, Europe uses the same vocabulary.
+                                    </p>
+                                    <p>
+                                        To take a trivial example, which of us ever undertakes laborious physical exercise, except to obtain some advantage from it? But who has any right to find fault with a man who chooses to enjoy a pleasure that has no annoying consequences, or one who avoids a pain that produces no resultant pleasure? On the other hand, we denounce.
+                                    </p>
+                                    <p class="small">
+                                        <strong>Best regards, Anthony Smith </strong>
+                                    </p>
+
+                                    <div class="mt-3">
+                                        <p>
+                                            <span><i class="fa fa-paperclip"></i> 2 attachments - </span>
+                                            <a href="#">Download all</a> | <a href="#">View all images</a>
+                                        </p>
+
+                                        <div class="attachment">
+                                            <div class="file-box">
+                                                <div class="file">
+                                                    <a href="#">
+                                                        <span class="corner"></span>
+
+                                                        <div class="icon">
+                                                            <i class="fa fa-file"></i>
+                                                        </div>
+                                                        <div class="file-name">
+                                                            Document_2025.doc
+                                                            <br>
+                                                            <small>Added: Jan 11, 2025</small>
+                                                        </div>
+                                                    </a>
+                                                </div>
+                                            </div>
+
+                                            <div class="file-box">
+                                                <div class="file">
+                                                    <a href="#">
+                                                        <span class="corner"></span>
+
+                                                        <div class="icon">
+                                                            <i class="fa fa-line-chart"></i>
+                                                        </div>
+                                                        <div class="file-name">
+                                                            Seels_2025.xls
+                                                            <br>
+                                                            <small>Added: May 13, 2025</small>
+                                                        </div>
+                                                    </a>
+                                                </div>
+                                            </div>
+
+                                            <div class="clearfix"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div id="tab-4" class="tab-pane">
+                                    <div class="float-end">
+                                        <div class="tooltip-demo">
+                                            <button class="btn btn-white btn-xs" data-bs-toggle="tooltip" data-bs-placement="left" title="Plug this message"><i class="fa fa-plug"></i> Plug it</button>
+                                            <button class="btn btn-white btn-xs" data-bs-toggle="tooltip" data-bs-placement="top" title="Mark as read"><i class="fa fa-eye"></i> </button>
+                                            <button class="btn btn-white btn-xs" data-bs-toggle="tooltip" data-bs-placement="top" title="" data-original-title="Mark as important"><i class="fa fa-exclamation"></i> </button>
+                                            <button class="btn btn-white btn-xs" data-bs-toggle="tooltip" data-bs-placement="top" title="" data-original-title="Move to trash"><i class="fa fa-trash"></i> </button>
+
+                                        </div>
+                                    </div>
+                                    <div class="small text-muted">
+                                        <i class="fa-regular fa-clock"></i> Thursday, 27 april 2025, 10:32 am
+                                    </div>
+
+                                    <h1>
+                                        Gregor Samsa woke from troubled dreams.
+                                    </h1>
+
+                                    <p>
+                                        His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked. "What's happened to me?" he thought. It wasn't a dream. His room, a proper human room although a little too small, lay peacefully between its four familiar walls.
+                                    </p>
+                                    <p>
+                                        To achieve this, it would be necessary to have uniform grammar, pronunciation and more common words. If several languages coalesce, the grammar of the resulting language is more simple and regular than that of the individual languages. The new common language will be more simple and regular than the existing European languages. It will be as simple as Occidental; in fact, it will be Occidental. To an English person, it will seem like simplified English, as a skeptical Cambridge friend of mine told me what Occidental is.
+                                    </p>
+                                    <p>
+                                        Travelling day in and day out. Doing business like this takes much more effort than doing your own business at home, and on top of that there's the curse of travelling, worries about making train connections, bad and irregular food, contact with different people all the time so that you can never get to know anyone or become friendly with them.
+                                    </p>
+
+                                    <p>
+                                        The European languages are members of the same family. Their separate existence is a myth. For science, music, sport, etc, Europe uses the same vocabulary.
+                                    </p>
+                                    <p>
+                                        To achieve this, it would be necessary to have uniform grammar, pronunciation and more common words. If several languages coalesce, the grammar of the resulting language is more simple and regular than that of the individual languages. The new common language will be more simple and regular than the existing European languages. It will be as simple as Occidental; in fact, it will be Occidental. To an English person, it will seem like simplified English, as a skeptical Cambridge friend of mine told me what Occidental is.
+                                    </p>
+                                    <p class="small">
+                                        <strong>Best regards, Anthony Smith </strong>
+                                    </p>
+
+                                    <div class="mt-3">
+                                        <p>
+                                            <span><i class="fa fa-paperclip"></i> 2 attachments - </span>
+                                            <a href="#">Download all</a>
+                                            |
+                                            <a href="#">View all images</a>
+                                        </p>
+
+                                        <div class="attachment">
+                                            <div class="file-box">
+                                                <div class="file">
+                                                    <a href="#">
+                                                        <span class="corner"></span>
+
+                                                        <div class="icon">
+                                                            <i class="fa fa-file"></i>
+                                                        </div>
+                                                        <div class="file-name">
+                                                            Document_2025.doc
+                                                            <br>
+                                                            <small>Added: Jan 11, 2025</small>
+                                                        </div>
+                                                    </a>
+                                                </div>
+
+                                            </div>
+                                            <div class="file-box">
+                                                <div class="file">
+                                                    <a href="#">
+                                                        <span class="corner"></span>
+
+                                                        <div class="icon">
+                                                            <i class="fa fa-line-chart"></i>
+                                                        </div>
+                                                        <div class="file-name">
+                                                            Seels_2025.xls
+                                                            <br>
+                                                            <small>Added: May 13, 2025</small>
+                                                        </div>
+                                                    </a>
+                                                </div>
+
+                                            </div>
+                                            <div class="clearfix"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            @@include('./partials/footer.html')
+
+        </div>
+
+    </div>
+
+    @@include('./partials/right-sidebar.html')
+
+    @@include('./partials/footer-scripts.html')
+
+</body>
+
+</html>

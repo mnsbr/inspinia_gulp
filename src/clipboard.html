@@ -1,0 +1,126 @@
+@@include('./partials/html.html')
+
+<head>
+    @@include("./partials/title-meta.html", {"title": "Copy to Clipboard"})
+
+    @@include('./partials/head-css.html')
+</head>
+
+<body>
+
+    <div id="wrapper">
+
+        @@include('./partials/sidenav.html')
+
+        <div id="page-wrapper" class="gray-bg">
+
+            @@include('./partials/topbar.html')
+
+            @@include("./partials/page-title.html", {"title":"Copy to Clipboard","subtitle":"Miscellaneous"})
+
+            <div class="wrapper wrapper-content animated fadeInRight">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Copy to clipboard</h5>
+                            </div>
+
+                            <div class="ibox-content">
+
+
+                                <p>
+                                    Modern copy to clipboard features. Just 2kb without flash!
+                                </p>
+
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <h3>Copy text from another element</h3>
+
+                                        <p>
+                                            A pretty common use case is to copy content from another element. You can do that by adding a <code>data-clipboard-target</code> attribute in your trigger element.
+                                        </p>
+                                        <p>
+                                            The value you include on this attribute needs to match another's element selector.
+                                        </p>
+
+                                        <p class="text-primary font-bold" id="copytext">Please press the button and copy me!</p>
+                                        <button class="btn btn-white" data-clipboard-target="#copytext"><i class="fa fa-copy"></i> Copy</button>
+
+                                        <div class="mt-3">
+                                            <strong>HTML markup</strong>
+                                        </div>
+                                        <pre>
+
+&lt;p id="copytext"&gt;Please press the button and copy me!&lt;/p&gt;
+
+&lt;button class="btn btn-white" data-clipboard-target="#copytext"&gt;&lt;i class="fa fa-copy"&gt;&lt;/i&gt; Copy&lt;/button&gt;
+                                    </pre>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h3>Cut text from another element</h3>
+
+                                        <p>
+                                            Additionally, you can define a <code>data-clipboard-action</code> attribute to specify if you want to either <code>copy</code> or <code>cut</code> content.
+                                        </p>
+
+                                        <textarea class="form-control" id="cuttext">This is example text that will be cuted fromt this textarea control.</textarea>
+                                        <button class="btn btn-white mt-3" data-clipboard-action="cut" data-clipboard-target="#cuttext"><i class="fa fa-cut"></i> Cut to clipboard</button>
+
+                                        <div class="mt-3">
+                                            <strong>HTML markup</strong>
+                                        </div>
+
+                                        <pre>
+
+&lt;textarea id="cuttext"&gt;This is example text that will be cuted fromt this textarea control.&lt;/textarea&gt;
+
+&lt;button class="btn btn-white" data-clipboard-action="cut" data-clipboard-target="#cuttext"&gt;&lt;i class="fa fa-cut"&gt;&lt;/i&gt; Cut to clipboard&lt;/button&gt;
+                                    </pre>
+
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Playground</h5>
+                            </div>
+
+                            <div class="ibox-content">
+
+
+                                <strong>
+
+                                    Paste and test you copied text.
+                                </strong>
+
+                                <textarea class="form-control border-start mt-3" style="height: 200px">
+
+                                </textarea>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            @@include('./partials/footer.html')
+
+        </div>
+
+    </div>
+
+    @@include('./partials/right-sidebar.html')
+
+    @@include('./partials/footer-scripts.html')
+
+    <!-- Clipboard -->
+    <script src="plugins/clipboard/js/clipboard.min.js"></script>
+
+    <script src="js/demo/clipboard.js"></script>
+
+</body>
+
+</html>

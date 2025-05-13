@@ -1,0 +1,546 @@
+@@include('./partials/html.html')
+
+<head>
+    @@include("./partials/title-meta.html", {"title": "Basic Form"})
+
+    @@include('./partials/head-css.html')
+</head>
+
+<body>
+
+    <div id="wrapper">
+
+        @@include('./partials/sidenav.html')
+
+        <div id="page-wrapper" class="gray-bg">
+
+            @@include('./partials/topbar.html')
+
+            @@include("./partials/page-title.html", {"title":"Basic Form","subtitle":"Forms"})
+
+            <div class="wrapper wrapper-content animated fadeInRight">
+                <div class="row">
+                    <div class="col-lg-7">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Basic form <small>Simple login form example</small></h5>
+                                <div class="ibox-tools">
+                                    <a class="collapse-link">
+                                        <i class="fa fa-chevron-up"></i>
+                                    </a>
+                                    <a class="dropdown-toggle" data-bs-toggle="dropdown" href="#">
+                                        <i class="fa fa-wrench"></i>
+                                    </a>
+                                    <ul class="dropdown-menu dropdown-user">
+                                        <li><a href="#" class="dropdown-item">Config option 1</a>
+                                        </li>
+                                        <li><a href="#" class="dropdown-item">Config option 2</a>
+                                        </li>
+                                    </ul>
+                                    <a class="close-link">
+                                        <i class="fa fa-times"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="ibox-content">
+                                <div class="row">
+                                    <div class="col-sm-6 border-end">
+                                        <h3 class="mt-0 mb-2">Sign in</h3>
+                                        <p>Sign in today for more expirience.</p>
+                                        <form role="form">
+                                            <div class="form-group"><label>Email</label> <input type="email" placeholder="Enter email" class="form-control"></div>
+                                            <div class="form-group"><label>Password</label> <input type="password" placeholder="Password" class="form-control"></div>
+                                            <div>
+                                                <button class="btn btn-sm btn-primary float-end mt-n1" type="submit"><strong>Log in</strong></button>
+                                                <label> <input type="checkbox" class="form-check-input"> Remember me </label>
+                                            </div>
+                                        </form>
+                                    </div>
+                                    <div class="col-sm-6">
+                                        <h4>Not a member?</h4>
+                                        <p>You can create an account:</p>
+                                        <p class="text-center">
+                                            <a href=""><i class="fa fa-sign-in big-icon text-muted text-opacity-25"></i></a>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Horizontal form</h5>
+                                <div class="ibox-tools">
+                                    <a class="collapse-link">
+                                        <i class="fa fa-chevron-up"></i>
+                                    </a>
+                                    <a class="dropdown-toggle" data-bs-toggle="dropdown" href="#">
+                                        <i class="fa fa-wrench"></i>
+                                    </a>
+                                    <ul class="dropdown-menu dropdown-user">
+                                        <li><a href="#" class="dropdown-item">Config option 1</a>
+                                        </li>
+                                        <li><a href="#" class="dropdown-item">Config option 2</a>
+                                        </li>
+                                    </ul>
+                                    <a class="close-link">
+                                        <i class="fa fa-times"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="ibox-content">
+                                <form>
+                                    <p>Sign in today for more expirience.</p>
+                                    <div class="form-group row"><label class="col-lg-2 col-form-label">Email</label>
+
+                                        <div class="col-lg-10"><input type="email" placeholder="Email" class="form-control"> <span class="form-text mb-0">Example block-level help text here.</span>
+                                        </div>
+                                    </div>
+                                    <div class="form-group row"><label class="col-lg-2 col-form-label">Password</label>
+
+                                        <div class="col-lg-10"><input type="password" placeholder="Password" class="form-control"></div>
+                                    </div>
+                                    <div class="form-group row">
+                                        <div class="col-lg-offset-2 col-lg-10">
+                                            <div>
+                                                <label> <input type="checkbox" class="form-check-input"> Remember me </label>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="form-group row">
+                                        <div class="col-lg-offset-2 col-lg-10">
+                                            <button class="btn btn-sm btn-white" type="submit">Sign in</button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-8">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Inline form</h5>
+                                <div class="ibox-tools">
+                                    <a class="collapse-link">
+                                        <i class="fa fa-chevron-up"></i>
+                                    </a>
+                                    <a class="dropdown-toggle" data-bs-toggle="dropdown" href="#">
+                                        <i class="fa fa-wrench"></i>
+                                    </a>
+                                    <ul class="dropdown-menu dropdown-user">
+                                        <li><a href="#" class="dropdown-item">Config option 1</a>
+                                        </li>
+                                        <li><a href="#" class="dropdown-item">Config option 2</a>
+                                        </li>
+                                    </ul>
+                                    <a class="close-link">
+                                        <i class="fa fa-times"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="ibox-content">
+                                <form role="form" class="form-inline">
+                                    <div class="form-group">
+                                        <label for="exampleInputEmail2" class="sr-only">Email address</label>
+                                        <input type="email" placeholder="Enter email" id="exampleInputEmail2" class="form-control">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="exampleInputPassword2" class="sr-only">Password</label>
+                                        <input type="password" placeholder="Password" id="exampleInputPassword2" class="form-control">
+                                    </div>
+                                    <div class="form-check abc-checkbox form-check-inline">
+                                        <input class="form-check-input" type="checkbox" class="form-check-input" value="option1">
+                                        <label class="form-check-label"> Remember me </label>
+                                    </div>
+                                    <button class="btn btn-white" type="submit">Sign in</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Modal form <small>Example of login in modal box</small></h5>
+                                <div class="ibox-tools">
+                                    <a class="collapse-link">
+                                        <i class="fa fa-chevron-up"></i>
+                                    </a>
+                                    <a class="dropdown-toggle" data-bs-toggle="dropdown" href="#">
+                                        <i class="fa fa-wrench"></i>
+                                    </a>
+                                    <ul class="dropdown-menu dropdown-user">
+                                        <li><a href="#" class="dropdown-item">Config option 1</a>
+                                        </li>
+                                        <li><a href="#" class="dropdown-item">Config option 2</a>
+                                        </li>
+                                    </ul>
+                                    <a class="close-link">
+                                        <i class="fa fa-times"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="ibox-content">
+                                <div class="text-center">
+                                    <a data-bs-toggle="modal" class="btn btn-primary" href="#modal-form">Form in simple modal box</a>
+                                </div>
+                                <div id="modal-form" class="modal fade" aria-hidden="true">
+                                    <div class="modal-dialog">
+                                        <div class="modal-content">
+                                            <div class="modal-body">
+                                                <div class="row">
+                                                    <div class="col-sm-6 border-end">
+                                                        <h3 class="mt-0 mb-2">Sign in</h3>
+
+                                                        <p>Sign in today for more expirience.</p>
+
+                                                        <form role="form">
+                                                            <div class="form-group"><label>Email</label> <input type="email" placeholder="Enter email" class="form-control"></div>
+                                                            <div class="form-group"><label>Password</label> <input type="password" placeholder="Password" class="form-control"></div>
+                                                            <div>
+                                                                <button class="btn btn-sm btn-primary float-end mt-n1" type="submit"><strong>Log in</strong></button>
+                                                                <label> <input type="checkbox" class="form-check-input"> Remember me </label>
+                                                            </div>
+                                                        </form>
+                                                    </div>
+                                                    <div class="col-sm-6">
+                                                        <h4>Not a member?</h4>
+                                                        <p>You can create an account:</p>
+                                                        <p class="text-center">
+                                                            <a href=""><i class="fa fa-sign-in big-icon"></i></a>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>All form elements <small>With custom checbox and radion elements.</small></h5>
+                                <div class="ibox-tools">
+                                    <a class="collapse-link">
+                                        <i class="fa fa-chevron-up"></i>
+                                    </a>
+                                    <a class="dropdown-toggle" data-bs-toggle="dropdown" href="#">
+                                        <i class="fa fa-wrench"></i>
+                                    </a>
+                                    <ul class="dropdown-menu dropdown-user">
+                                        <li><a href="#" class="dropdown-item">Config option 1</a>
+                                        </li>
+                                        <li><a href="#" class="dropdown-item">Config option 2</a>
+                                        </li>
+                                    </ul>
+                                    <a class="close-link">
+                                        <i class="fa fa-times"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="ibox-content">
+                                <form method="get">
+                                    <div class="form-group  row"><label class="col-sm-2 col-form-label">Normal</label>
+
+                                        <div class="col-sm-10"><input type="text" class="form-control"></div>
+                                    </div>
+                                    <div class="hr-line-dashed"></div>
+                                    <div class="form-group row"><label class="col-sm-2 col-form-label">Help text</label>
+                                        <div class="col-sm-10"><input type="text" class="form-control"> <span class="form-text mb-0">A d-block of help text that breaks onto a new line and may extend beyond one line.</span>
+                                        </div>
+                                    </div>
+                                    <div class="hr-line-dashed"></div>
+                                    <div class="form-group row"><label class="col-sm-2 col-form-label">Password</label>
+
+                                        <div class="col-sm-10"><input type="password" class="form-control" name="password"></div>
+                                    </div>
+                                    <div class="hr-line-dashed"></div>
+                                    <div class="form-group row"><label class="col-sm-2 col-form-label">Placeholder</label>
+
+                                        <div class="col-sm-10"><input type="text" placeholder="placeholder" class="form-control"></div>
+                                    </div>
+                                    <div class="hr-line-dashed"></div>
+                                    <div class="form-group row"><label class="col-lg-2 col-form-label">Disabled</label>
+
+                                        <div class="col-lg-10"><input type="text" disabled="" placeholder="Disabled input here..." class="form-control"></div>
+                                    </div>
+                                    <div class="hr-line-dashed"></div>
+                                    <div class="form-group row"><label class="col-lg-2 col-form-label">Static control</label>
+
+                                        <div class="col-lg-10">
+                                            <p class="form-control-static">email@example.com</p>
+                                        </div>
+                                    </div>
+                                    <div class="hr-line-dashed"></div>
+                                    <div class="form-group row"><label class="col-sm-2 col-form-label">Checkboxes and radios <br />
+                                            <small class="text-primary">Normal Bootstrap elements</small></label>
+
+                                        <div class="col-sm-10">
+                                            <div><label> <input type="checkbox" class="form-check-input" value=""> Option one is this and that&mdash;be sure to include why it's great </label></div>
+                                            <div><label> <input type="radio" class="form-check-input" checked="" value="option1" id="optionsRadios1" name="optionsRadios"> Option one is this and that&mdash;be sure to
+                                                    include why it's great </label></div>
+                                            <div><label> <input type="radio" class="form-check-input" value="option2" id="optionsRadios2" name="optionsRadios"> Option two can be something else and selecting it will
+                                                    deselect option one </label></div>
+                                        </div>
+                                    </div>
+                                    <div class="hr-line-dashed"></div>
+                                    <div class="form-group row"><label class="col-sm-2 col-form-label">Inline checkboxes</label>
+
+                                        <div class="col-sm-10">
+                                            <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="checkbox" id="inlineCheckbox1" value="option1">
+                                                <label class="form-check-label" for="inlineCheckbox1">1</label>
+                                              </div>
+                                              <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="checkbox" id="inlineCheckbox2" value="option2">
+                                                <label class="form-check-label" for="inlineCheckbox2">2</label>
+                                              </div>
+                                              <div class="form-check form-check-inline">
+                                                <input class="form-check-input" type="checkbox" id="inlineCheckbox3" value="option3" disabled>
+                                                <label class="form-check-label" for="inlineCheckbox3">3 (disabled)</label>
+                                              </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="hr-line-dashed"></div>
+                                    <div class="form-group row"><label class="col-sm-2 col-form-label">Checkboxes &amp; radios <br /><small class="text-primary">Custom elements</small></label>
+
+                                        <div class="col-sm-10">
+                                            <div><label> <input type="checkbox" class="form-check-input" value=""> <i></i> Option one </label></div>
+                                            <div><label> <input type="checkbox" class="form-check-input" value="" checked=""> <i></i> Option two checked </label></div>
+                                            <div><label> <input type="checkbox" class="form-check-input" value="" disabled="" checked=""> <i></i> Option three checked and disabled </label></div>
+                                            <div><label> <input type="checkbox" class="form-check-input" value="" disabled=""> <i></i> Option four disabled </label></div>
+                                            <div><label> <input type="radio" class="form-check-input" value="option1" name="a"> <i></i> Option one </label></div>
+                                            <div><label> <input type="radio" class="form-check-input" checked="" value="option2" name="a"> <i></i> Option two checked </label></div>
+                                            <div><label> <input type="radio" class="form-check-input" disabled="" checked="" value="option2"> <i></i> Option three checked and disabled </label></div>
+                                            <div><label> <input type="radio" class="form-check-input" disabled="" name="a"> <i></i> Option four disabled </label></div>
+                                        </div>
+                                    </div>
+
+
+                                    <div class="hr-line-dashed"></div>
+
+                                    <div class="form-group row">
+                                        <label class="col-sm-2 col-form-label">Select</label>
+
+                                        <div class="col-sm-10"><select class="form-select mb-2" name="account">
+                                                <option>option 1</option>
+                                                <option>option 2</option>
+                                                <option>option 3</option>
+                                                <option>option 4</option>
+                                            </select>
+
+                                            <div class="col-lg-4"><select class="form-select" multiple="">
+                                                    <option>option 1</option>
+                                                    <option>option 2</option>
+                                                    <option>option 3</option>
+                                                    <option>option 4</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="hr-line-dashed"></div>
+
+                                    <div class="form-group row has-success">
+                                        <label class="col-sm-2 col-form-label">Input with success</label>
+                                        <div class="col-sm-10"><input type="text" class="form-control"></div>
+                                    </div>
+
+                                    <div class="hr-line-dashed"></div>
+
+                                    <div class="form-group row has-warning">
+                                        <label class="col-sm-2 col-form-label">Input with warning</label>
+                                        <div class="col-sm-10"><input type="text" class="form-control"></div>
+                                    </div>
+
+                                    <div class="hr-line-dashed"></div>
+
+                                    <div class="form-group  row has-error">
+                                        <label class="col-sm-2 col-form-label">Input with error</label>
+                                        <div class="col-sm-10"><input type="text" class="form-control"></div>
+                                    </div>
+
+                                    <div class="hr-line-dashed"></div>
+
+                                    <div class="form-group row"><label class="col-sm-2 col-form-label">Control sizing</label>
+
+                                        <div class="col-sm-10"><input type="text" placeholder=".form-control-lg" class="form-control form-control-lg mb-2">
+                                            <input type="text" placeholder="Default input" class="form-control mb-2"> <input type="text" placeholder=".form-control-sm" class="form-control form-control-sm">
+                                        </div>
+                                    </div>
+
+                                    <div class="hr-line-dashed"></div>
+
+                                    <div class="form-group row"><label class="col-sm-2 col-form-label">Column sizing</label>
+
+                                        <div class="col-sm-10">
+                                            <div class="row">
+                                                <div class="col-md-2"><input type="text" placeholder=".col-md-2" class="form-control"></div>
+                                                <div class="col-md-3"><input type="text" placeholder=".col-md-3" class="form-control"></div>
+                                                <div class="col-md-4"><input type="text" placeholder=".col-md-4" class="form-control"></div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="hr-line-dashed"></div>
+
+                                    <div class="form-group row"><label class="col-sm-2 col-form-label">Input groups</label>
+
+                                        <div class="col-sm-10">
+                                            <div class="input-group mb-2">
+                                                <div class="input-group-text">
+                                                    @
+                                                </div>
+                                                <input type="text" placeholder="Username" class="form-control">
+                                            </div>
+                                            <div class="input-group mb-2">
+                                                <input type="text" class="form-control">
+                                                <div class="input-group-text">
+                                                    .00
+                                                </div>
+                                            </div>
+                                            <div class="input-group mb-2">
+                                                <div class="input-group-text">
+                                                    $
+                                                </div>
+                                                <input type="text" class="form-control">
+                                                <div class="input-group-text">
+                                                    .00
+                                                </div>
+                                            </div>
+                                            <div class="input-group mb-2">
+                                                <div class="input-group-text">
+                                                    <input type="checkbox" class="form-check-input mt-0">
+                                                </div>
+                                                <input type="text" class="form-control">
+                                            </div>
+                                            <div class="input-group mb-2">
+                                                <div class="input-group-text">
+                                                    <input type="radio" class="form-check-input mt-0">
+                                                </div>
+                                                <input type="text" class="form-control">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="hr-line-dashed"></div>
+
+                                    <div class="form-group row"><label class="col-sm-2 col-form-label">Button addons</label>
+
+                                        <div class="col-sm-10">
+
+                                            <div class="input-group mb-2">
+                                                <button type="button" class="btn btn-primary">Go!</button>
+                                                <input type="text" class="form-control">
+                                            </div>
+                                            <div class="input-group"><input type="text" class="form-control">
+                                                <button type="button" class="btn btn-primary">Go!</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="hr-line-dashed"></div>
+                                    <div class="form-group row"><label class="col-sm-2 col-form-label">With dropdowns</label>
+
+                                        <div class="col-sm-10">
+                                            <div class="input-group mb-2">
+                                                <button data-bs-toggle="dropdown" class="btn btn-white dropdown-toggle" type="button">Action </button>
+                                                <ul class="dropdown-menu">
+                                                    <li><a href="#" class="dropdown-item">Action</a></li>
+                                                    <li><a href="#" class="dropdown-item">Another action</a></li>
+                                                    <li><a href="#" class="dropdown-item">Something else here</a></li>
+                                                    <li class="dropdown-divider"></li>
+                                                    <li><a href="#" class="dropdown-item">Separated link</a></li>
+                                                </ul>
+                                                <input type="text" class="form-control">
+                                            </div>
+
+                                            <div class="input-group">
+                                                <input type="text" class="form-control">
+
+                                                <button data-bs-toggle="dropdown" class="btn btn-white dropdown-toggle" type="button">Action </button>
+                                                <ul class="dropdown-menu float-end">
+                                                    <li><a href="#" class="dropdown-item">Action</a></li>
+                                                    <li><a href="#" class="dropdown-item">Another action</a></li>
+                                                    <li><a href="#" class="dropdown-item">Something else here</a></li>
+                                                    <li class="dropdown-divider"></li>
+                                                    <li><a href="#" class="dropdown-item">Separated link</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="hr-line-dashed"></div>
+                                    <div class="form-group row"><label class="col-sm-2 col-form-label">Segmented</label>
+
+                                        <div class="col-sm-10">
+                                            <div class="input-group mb-2">
+                                                <button tabindex="-1" class="btn btn-white" type="button">Action</button>
+                                                <button data-bs-toggle="dropdown" class="btn btn-white dropdown-toggle" type="button"></button>
+                                                <ul class="dropdown-menu">
+                                                    <li><a href="#" class="dropdown-item">Action</a></li>
+                                                    <li><a href="#" class="dropdown-item">Another action</a></li>
+                                                    <li><a href="#" class="dropdown-item">Something else here</a></li>
+                                                    <li class="dropdown-divider"></li>
+                                                    <li><a href="#" class="dropdown-item">Separated link</a></li>
+                                                </ul>
+                                                <input type="text" class="form-control">
+                                            </div>
+
+                                            <div class="input-group">
+                                                <button tabindex="-1" class="btn btn-white" type="button">Action</button>
+                                                <button data-bs-toggle="dropdown" class="btn btn-white dropdown-toggle" type="button"></button>
+                                                <ul class="dropdown-menu">
+                                                    <li><a href="#" class="dropdown-item">Action</a></li>
+                                                    <li><a href="#" class="dropdown-item">Another action</a></li>
+                                                    <li><a href="#" class="dropdown-item">Something else here</a></li>
+                                                    <li class="dropdown-divider"></li>
+                                                    <li><a href="#" class="dropdown-item">Separated link</a></li>
+                                                </ul>
+
+                                                <input type="text" class="form-control">
+
+                                                <button tabindex="-1" class="btn btn-white" type="button">Action</button>
+                                                <button data-bs-toggle="dropdown" class="btn btn-white dropdown-toggle" type="button"></button>
+                                                <ul class="dropdown-menu float-end">
+                                                    <li><a href="#" class="dropdown-item">Action</a></li>
+                                                    <li><a href="#" class="dropdown-item">Another action</a></li>
+                                                    <li><a href="#" class="dropdown-item">Something else here</a></li>
+                                                    <li class="dropdown-divider"></li>
+                                                    <li><a href="#" class="dropdown-item">Separated link</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="hr-line-dashed"></div>
+                                    <div class="form-group row">
+                                        <div class="col-sm-4 col-sm-offset-2">
+                                            <button class="btn btn-white btn-sm" type="submit">Cancel</button>
+                                            <button class="btn btn-primary btn-sm" type="submit">Save changes</button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            @@include('./partials/footer.html')
+
+        </div>
+
+    </div>
+
+    @@include('./partials/right-sidebar.html')
+
+    @@include('./partials/footer-scripts.html')
+
+</body>
+
+</html>

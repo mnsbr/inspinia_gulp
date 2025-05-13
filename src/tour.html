@@ -1,0 +1,117 @@
+@@include('./partials/html.html')
+
+<head>
+    @@include("./partials/title-meta.html", {"title": "Tour"})
+
+    <!-- Tour Plugins CSS-->
+    <link href="plugins/hopscotch/css/hopscotch.css" rel="stylesheet">
+
+    @@include('./partials/head-css.html')
+</head>
+
+<body>
+
+    <div id="wrapper">
+
+        @@include('./partials/sidenav.html')
+
+        <div id="page-wrapper" class="gray-bg">
+
+            @@include('./partials/topbar.html')
+
+            @@include("./partials/page-title.html", {"title":"Bootstrap Tour","subtitle":"Miscellaneous"})
+
+            <div class="wrapper wrapper-content animated fadeInRight">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Bootstrap Tour</h5>
+                            </div>
+
+                            <div class="ibox-content">
+                                <p>
+                                    Quick and easy way to build your product tours with Bootstrap Popovers.
+                                </p>
+
+                                <div class="mt-2">
+                                    <a href="#" class="btn btn-primary startTour"><i class="fa fa-play"></i> Start Tour</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Tour steps</h5>
+                            </div>
+                            <div class="ibox-content text-center" id="step1">
+                                <div class="p-3">
+                                    <h3>Step 1</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Tour steps</h5>
+                            </div>
+                            <div class="ibox-content text-center" id="step2">
+                                <div class="p-3">
+                                    <h3>Step 2</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Tour steps</h5>
+                            </div>
+                            <div class="ibox-content text-center" id="step3">
+                                <div class="p-3">
+                                    <h3>Step 3</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Tour steps</h5>
+                            </div>
+                            <div class="ibox-content text-center" id="step4">
+                                <div class="p-4">
+                                    <h3>Step 4</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            @@include('./partials/footer.html')
+
+        </div>
+
+    </div>
+
+    @@include('./partials/right-sidebar.html')
+
+    @@include('./partials/footer-scripts.html')
+
+    <!-- Tour Plugin js -->
+    <script src="plugins/hopscotch/js/hopscotch.js"></script>
+
+    <!-- Tour Demo js -->
+    <script src="js/pages/tour.js"></script>
+
+</body>
+
+</html>

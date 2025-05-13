@@ -1,0 +1,238 @@
+@@include('./partials/html.html')
+
+<head>
+    @@include("./partials/title-meta.html", {"title": "Grid Opons"})
+
+    @@include('./partials/head-css.html')
+</head>
+
+<body>
+
+    <div id="wrapper">
+
+        @@include('./partials/sidenav.html')
+
+        <div id="page-wrapper" class="gray-bg">
+
+            @@include('./partials/topbar.html')
+
+            @@include("./partials/page-title.html", {"title":"Grid Options - based on Bootstrap Grid system overview","subtitle":"Layout"})
+
+            <div class="wrapper wrapper-content">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>Grid options</h5>
+                                <div class="ibox-tools">
+                                    <a class="collapse-link">
+                                        <i class="fa fa-chevron-up"></i>
+                                    </a>
+                                    <a class="dropdown-toggle" data-bs-toggle="dropdown" href="#">
+                                        <i class="fa fa-wrench"></i>
+                                    </a>
+                                    <ul class="dropdown-menu dropdown-user">
+                                        <li><a href="#" class="dropdown-item">Config option 1</a>
+                                        </li>
+                                        <li><a href="#" class="dropdown-item">Config option 2</a>
+                                        </li>
+                                    </ul>
+                                    <a class="close-link">
+                                        <i class="fa fa-times"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="ibox-content">
+
+                                <p>While Bootstrap uses ems or rems for defining most sizes, pxs are used for grid breakpoints and container widths. This is because the viewport width is in pixels and does not change with the font size.
+
+                                    See how aspects of the Bootstrap grid system work across multiple devices with a handy table.</p>
+                                <div class="table-responsive">
+                                    <table class="table table-bordered table-striped mb-4">
+                                        <thead>
+                                            <tr>
+                                                <th scope="col"></th>
+                                                <th scope="col">
+                                                    xs<br>
+                                                    <span class="fw-normal">&lt;576px</span>
+                                                </th>
+                                                <th scope="col">
+                                                    sm<br>
+                                                    <span class="fw-normal">≥576px</span>
+                                                </th>
+                                                <th scope="col">
+                                                    md<br>
+                                                    <span class="fw-normal">≥768px</span>
+                                                </th>
+                                                <th scope="col">
+                                                    lg<br>
+                                                    <span class="fw-normal">≥992px</span>
+                                                </th>
+                                                <th scope="col">
+                                                    xl<br>
+                                                    <span class="fw-normal">≥1200px</span>
+                                                </th>
+                                                <th scope="col">
+                                                    xxl<br>
+                                                    <span class="fw-normal">≥1400px</span>
+                                                </th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <th class="text-nowrap" scope="row">Container <code class="fw-normal">max-width</code></th>
+                                                <td>None (auto)</td>
+                                                <td>540px</td>
+                                                <td>720px</td>
+                                                <td>960px</td>
+                                                <td>1140px</td>
+                                                <td>1320px</td>
+                                            </tr>
+                                            <tr>
+                                                <th class="text-nowrap" scope="row">Class prefix</th>
+                                                <td><code>.col-</code></td>
+                                                <td><code>.col-sm-</code></td>
+                                                <td><code>.col-md-</code></td>
+                                                <td><code>.col-lg-</code></td>
+                                                <td><code>.col-xl-</code></td>
+                                                <td><code>.col-xxl-</code></td>
+                                            </tr>
+                                            <tr>
+                                                <th class="text-nowrap" scope="row"># of columns</th>
+                                                <td colspan="6">12</td>
+                                            </tr>
+                                            <tr>
+                                                <th class="text-nowrap" scope="row">Gutter width</th>
+                                                <td colspan="6">1.25rem (.625rem on left and right)</td>
+                                            </tr>
+                                            <tr>
+                                                <th class="text-nowrap" scope="row">Custom gutters</th>
+                                                <td colspan="6"><a href="/docs/5.3/layout/gutters/">Yes</a></td>
+                                            </tr>
+                                            <tr>
+                                                <th class="text-nowrap" scope="row">Nestable</th>
+                                                <td colspan="6"><a href="#nesting">Yes</a></td>
+                                            </tr>
+                                            <tr>
+                                                <th class="text-nowrap" scope="row">Column ordering</th>
+                                                <td colspan="6"><a href="/docs/5.3/layout/columns/#reordering">Yes</a></td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <p>Grid classes apply to devices with screen widths greater than or equal to the breakpoint sizes, and override grid classes targeted at smaller devices. Therefore, applying any
+                                    <code>.col-md-</code> class to an element will not only affect its styling on medium devices but also on large devices if a
+                                    <code>.col-lg-</code> class is not present.
+                                </p>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="ibox">
+                            <div class="ibox-title">
+                                <h5>How it works</h5>
+                                <div class="ibox-tools">
+                                    <a class="collapse-link">
+                                        <i class="fa fa-chevron-up"></i>
+                                    </a>
+                                    <a class="dropdown-toggle" data-bs-toggle="dropdown" href="#">
+                                        <i class="fa fa-wrench"></i>
+                                    </a>
+                                    <ul class="dropdown-menu dropdown-user">
+                                        <li><a href="#" class="dropdown-item">Config option 1</a>
+                                        </li>
+                                        <li><a href="#" class="dropdown-item">Config option 2</a>
+                                        </li>
+                                    </ul>
+                                    <a class="close-link">
+                                        <i class="fa fa-times"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="ibox-content">
+
+                                <p>
+                                    How it works
+                                    Bootstrap’s grid system uses a series of containers, rows, and columns to layout and align content. It’s built with flexbox and is fully responsive. Below is an example and an in-depth look at how the grid comes together.</p>
+                                <div class="container-fluid my-2">
+                                    <div class="row">
+                                        <div class="col-sm bg-light px-3 py-2 border">
+                                            One of three columns
+                                        </div>
+                                        <div class="col-sm bg-light px-3 py-2 border">
+                                            One of three columns
+                                        </div>
+                                        <div class="col-sm bg-light px-3 py-2 border">
+                                            One of three columns
+                                        </div>
+                                    </div>
+                                </div>
+                                <pre>
+&lt;div class="container"&gt;
+    &lt;div class="row"&gt;
+        &lt;div class="col-sm"&gt;
+            One of three columns
+        &lt;/div&gt;
+        &lt;div class="col-sm"&gt;
+            One of three columns
+        &lt;/div&gt;
+        &lt;div class="col-sm"&gt;
+            One of three columns
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</pre>
+
+                                <p>The above example creates three equal-width columns on small, medium, large, and extra large devices using our predefined grid classes. Those columns are centered in the page with the parent <code>.container</code>.</p>
+                                <p>Breaking it down, here’s how it works:</p>
+                                <ul>
+                                    <li>Containers provide a means to center and horizontally pad your site’s contents. Use <code>.container</code> for a responsive pixel width or <code>.container-fluid</code> for <code>width: 100%</code> across all viewport and device sizes.</li>
+                                    <li>Rows are wrappers for columns. Each column has horizontal <code>padding</code> (called a gutter) for controlling the space between them. This <code>padding</code> is then counteracted on the rows with negative margins. This way, all the content in your columns is visually aligned down the left side.</li>
+                                    <li>In a grid layout, content must be placed within columns and only columns may be immediate children of rows.</li>
+                                    <li>Thanks to flexbox, grid columns without a specified <code>width</code> will automatically layout as equal width columns. For example, four instances of <code>.col-sm</code> will each automatically be 25% wide from the small breakpoint and up. See the <a href="http://getbootstrap.com/docs/4.1/layout/grid/#auto-layout-columns">auto-layout columns</a> section for more examples.</li>
+                                    <li>Column classes indicate the number of columns you’d like to use out of the possible 12 per row. So, if you want three equal-width columns across, you can use <code>.col-4</code>.</li>
+                                    <li>Column <code>width</code>s are set in percentages, so they’re always fluid and sized relative to their parent element.</li>
+                                    <li>Columns have horizontal <code>padding</code> to create the gutters between individual columns, however, you can remove the <code>margin</code> from rows and <code>padding</code> from columns with <code>.no-gutters</code> on the <code>.row</code>.</li>
+                                    <li>To make the grid responsive, there are five grid breakpoints, one for each <a href="http://getbootstrap.com/docs/4.1/layout/overview/#responsive-breakpoints">responsive breakpoint</a>: all breakpoints (extra small), small, medium, large, and extra large.</li>
+                                    <li>Grid breakpoints are based on minimum width media queries, meaning <strong>they apply to that one breakpoint and all those above it</strong> (e.g., <code>.col-sm-4</code> applies to small, medium, large, and extra large devices, but not the first <code>xs</code> breakpoint).</li>
+                                    <li>You can use predefined grid classes (like <code>.col-4</code>) or Sass mixins for more semantic markup.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="ibox">
+                            <div class="ibox-content">
+                                <h2>Full documentation presenting all available options and examples you can find on: <a target="_blank" href="http://getbootstrap.com/docs/5.3/layout/grid/">http://getbootstrap.com/docs/5.3/layout/grid/</a></h2>
+                            </div>
+                            <div class="ibox-footer">
+                                Bootstrap version 5.3.3
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            @@include('./partials/footer.html')
+
+        </div>
+
+    </div>
+
+    @@include('./partials/right-sidebar.html')
+
+    @@include('./partials/footer-scripts.html')
+
+    <!-- Peity -->
+    <script src="plugins/peity/js/jquery.peity.min.js"></script>
+
+    <!-- Peity -->
+    <script src="js/demo/peity-demo.js"></script>
+
+    <script src="js/demo/form_basic.js"></script>
+
+</body>
+
+</html>
